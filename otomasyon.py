@@ -36,7 +36,8 @@ def senaryo_uret():
         "Sadece seslendirilecek düz metni ver. Başlık, sahne tarifi, emoji veya yıldız işareti kullanma."
     )
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
+
         contents=prompt
     )
     return response.text.strip()
