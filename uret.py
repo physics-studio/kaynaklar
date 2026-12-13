@@ -44,13 +44,21 @@ def font_bul():
 FONT_YOLU = font_bul()
 
 
+OLCEK = 1.2 if "Caveat" in FONT_YOLU else 1.0
+
+
 def font(boyut, kalin=True):
-    f = ImageFont.truetype(FONT_YOLU, boyut)
+    f = ImageFont.truetype(FONT_YOLU, int(boyut * OLCEK))
     try:  # Caveat degisken fontu
         f.set_variation_by_axes([700 if kalin else 500])
     except Exception:
         pass
     return f
+
+
+def yuk(f):
+    a, d = f.getmetrics()
+    return int((a + d) * 0.98)
 
 
 def sar(metin, f, genislik):
@@ -122,17 +130,21 @@ def kart(d, x, y, w, h, etiket, satirlar, bar, renk, t, a, b):
     for gy in range(y + 16, y + h - 16, 40):
         d.line([(x + 16, gy), (x + w - 16, gy)], fill=(226, 232, 242), width=1)
     ara = (b - a) / (len(satirlar) + 2)
-    f_e = font(int(66 * o))
-    while f_e.getlength(etiket) > w - 100 and f_e.size > 30:
-        f_e = font(f_e.size - 2)
+    tb = 66
+    f_e = font(int(tb * o))
+    while f_e.getlength(etiket) > w - 100 and tb > 24:
+        tb -= 2
+        f_e = font(int(tb * o))
     d.text((x + 50, y + 44 * o), yazi_orani(etiket, a, a + ara, t), font=f_e, fill=renk)
-    f_l = font(int(54 * o), False)
-    while max(f_l.getlength(s) for s in satirlar) > w - 100 and f_l.size > 28:
-        f_l = font(f_l.size - 2, False)
-    yy = y + 134 * o
+    lb = 54
+    f_l = font(int(lb * o), False)
+    while max(f_l.getlength(s) for s in satirlar) > w - 100 and lb > 22:
+        lb -= 2
+        f_l = font(int(lb * o), False)
+    yy = y + 44 * o + yuk(f_e) + 6 * o
     for i, s in enumerate(satirlar):
         d.text((x + 50, yy), yazi_orani(s, a + ara * (i + 1), a + ara * (i + 2), t), font=f_l, fill=INK)
-        yy += 74 * o
+        yy += yuk(f_l) + 2 * o
     bx, by, bw, bh = x + 50, y + h - 84 * o, w - 100, 36 * o
     d.rounded_rectangle((bx, by, bx + bw, by + bh), 17, fill=(224, 228, 238))
     dolu = max(0.0, min(1.0, (t - (b - 2 * ara)) / (2 * ara))) * bar
@@ -140,52 +152,53 @@ def kart(d, x, y, w, h, etiket, satirlar, bar, renk, t, a, b):
         d.rounded_rectangle((bx, by, bx + max(bh, bw * dolu), by + bh), 17, fill=renk)
 
 
-def kare_ciz(zemin, k, t):
+def kare_ciz(zemin, k, t, pl):
+    """pl = [e0, e1, e2, e3]: konusma parcalarinin bitis oranlari."""
+    e0, e1, e2, e3 = pl
     img = zemin.copy()
     d = ImageDraw.Draw(img)
-    f_b = font(84)
+    f_b = font(80)
     baslik_satirlari = sar(k["baslik"], f_b, 800)
-    y = 160
+    y = 150
     toplam = " ".join(baslik_satirlari)
-    kalan = len(yazi_orani(toplam, 0.02, 0.14, t))
+    kalan = len(yazi_orani(toplam, 0.01, e0 * 0.85, t))
     for s in baslik_satirlari:
         d.text((190, y), s[:max(0, kalan)], font=f_b, fill=INK)
         kalan -= len(s) + 1
-        y += 96
+        y += yuk(f_b)
     f_s = font(52, False)
-    y += 14
-    soru_satirlari = sar(k["soru"], f_s, 800)
-    kalan = len(yazi_orani(k["soru"], 0.15, 0.26, t))
-    for s in soru_satirlari:
+    y += 10
+    kalan = len(yazi_orani(k["soru"], e0 * 0.6, e0 + 0.02, t))
+    for s in sar(k["soru"], f_s, 800):
         d.text((190, y), s[:max(0, kalan)], font=f_s, fill=RED)
         kalan -= len(s) + 1
-        y += 62
+        y += yuk(f_s)
     f_c = font(58)
     sonuc_satirlari = sar(k["sonuc"], f_c, 800)
-    sonuc_h = len(sonuc_satirlari) * 68 + 30
+    sonuc_h = len(sonuc_satirlari) * yuk(f_c) + 30
     ky = y + 24
     bos = 1700 - ky - sonuc_h - 40
     kh = int(max(250, min(400, bos / 2)))
-    kart(d, 190, ky, 790, kh, k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, 0.28, 0.52)
-    kart(d, 190, ky + kh + 40, 790, kh, k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, 0.54, 0.78)
+    kart(d, 190, ky, 790, kh, k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, e0, e1 - 0.01)
+    kart(d, 190, ky + kh + 40, 790, kh, k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, e1, e2 - 0.01)
     sy = ky + 2 * kh + 80
-    kalan = len(yazi_orani(k["sonuc"], 0.80, 0.93, t))
+    kalan = len(yazi_orani(k["sonuc"], e2, e3 - 0.01, t))
     for s in sonuc_satirlari:
         d.text((190, sy), s[:max(0, kalan)], font=f_c, fill=RED)
         kalan -= len(s) + 1
-        sy += 68
-    if t > 0.93:
-        zig_zag_alt_cizgi(d, 190, 980, sy + 2, RED, min(1.0, (t - 0.93) / 0.05))
+        sy += yuk(f_c)
+    if t > e3:
+        zig_zag_alt_cizgi(d, 190, 980, sy + 2, RED, min(1.0, (t - e3) / 0.03))
     return img
 
 
-def anlatim(k):
-    return " ".join([k["baslik"], k["soru"], k["a"]["say"], k["b"]["say"], k["sonuc"]])
+def parcalar(k):
+    return [k["baslik"], k["a"]["say"], k["b"]["say"], k["sonuc"]]
 
 
 async def ses_uret(metin, yol, ses="tr-TR-AhmetNeural"):
     import edge_tts
-    await edge_tts.Communicate(metin, ses, rate="+5%").save(yol)
+    await edge_tts.Communicate(metin, ses, rate="+8%").save(yol)
 
 
 def sure_olc(yol):
@@ -210,24 +223,46 @@ def video_uret(k, cikis="videolar"):
     gecici = f"/tmp/ps_{k['id']}"
     os.makedirs(gecici, exist_ok=True)
     mp3 = f"{gecici}/ses.mp3"
-    if os.environ.get("SESSIZ") == "1":  # yerel test: ses yok
-        sure = 14.0
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
-                        "-t", str(sure), mp3], check=True)
-    else:
-        asyncio.run(ses_uret(anlatim(k), mp3))
-        sure = max(14.0, sure_olc(mp3) + 1.2)
+    PAD, SON = 0.3, 1.6
+    sureler, dosyalar = [], []
+    for i, metin in enumerate(parcalar(k)):
+        yol = f"{gecici}/p{i}.mp3"
+        if os.environ.get("SESSIZ") == "1":
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
+                            "-t", "3.5", yol], check=True)
+        else:
+            for deneme in range(3):
+                try:
+                    asyncio.run(ses_uret(metin, yol))
+                    break
+                except Exception as e:
+                    print("ses hatasi, tekrar:", e)
+                    if deneme == 2:
+                        raise
+        sureler.append(sure_olc(yol) + PAD)
+        dosyalar.append(yol)
+    girdiler, filtre = [], ""
+    for i, yol in enumerate(dosyalar):
+        girdiler += ["-i", yol]
+        filtre += f"[{i}:a]aresample=24000,apad=pad_dur={PAD}[a{i}];"
+    filtre += "".join(f"[a{i}]" for i in range(len(dosyalar))) + f"concat=n={len(dosyalar)}:v=0:a=1,apad=pad_dur={SON}[out]"
+    subprocess.run(["ffmpeg", "-y", "-v", "error"] + girdiler + ["-filter_complex", filtre, "-map", "[out]", mp3], check=True)
+    sure = sum(sureler) + SON
+    cum, pl = 0.0, []
+    for x in sureler:
+        cum += x
+        pl.append(cum / sure)
     n = int(sure * FPS)
     zemin = arka_plan()
     cikti = f"{cikis}/{k['id']}.mp4"
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-         "-r", str(FPS), "-i", "-", "-i", mp3, "-af", "apad", "-t", f"{sure:.2f}",
+         "-r", str(FPS), "-i", "-", "-i", mp3, "-t", f"{sure:.2f}",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", cikti],
         stdin=subprocess.PIPE)
     for i in range(n):
-        ff.stdin.write(kare_ciz(zemin, k, i / (n - 1)).tobytes())
+        ff.stdin.write(kare_ciz(zemin, k, i / (n - 1), pl).tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
         sys.exit("ffmpeg hata verdi")

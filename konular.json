@@ -12,7 +12,7 @@
     "Periyot: ≈ 2,84 s"
    ],
    "bar": 0.5,
-   "say": "Otuz kilogramlık çocukta, ip uzunluğu iki metre ise, bir sallanma yaklaşık iki virgül seksen dört saniye sürer.",
+   "say": "Otuz kilogramlık çocukta, iki metrelik iple, bir sallanma yaklaşık iki virgül seksen dört saniye sürer.",
    "ozet": "30 kg: ip 2 m → periyot ≈ 2,84 s"
   },
   "b": {
@@ -22,7 +22,7 @@
     "Periyot: ≈ 2,84 s"
    ],
    "bar": 0.5,
-   "say": "Altmış kilogramlık çocukta da süre aynı: yaklaşık iki virgül seksen dört saniye.",
+   "say": "Altmış kilogramlık çocukta da aynı: iki virgül seksen dört saniye.",
    "ozet": "60 kg: ip 2 m → periyot ≈ 2,84 s"
   },
   "sonuc": "Kütle hiç etkilemez! Periyot yalnızca ip uzunluğuna ve yerçekimine bağlıdır.",
@@ -42,7 +42,7 @@
     "Kuvvet: 60 N"
    ],
    "bar": 1.0,
-   "say": "Menteşeye otuz santim yakınken on sekiz newton metre tork için altmış newton kuvvet gerekir.",
+   "say": "Menteşeye otuz santim yakından itersen, altmış newton kuvvet gerekir.",
    "ozet": "Menteşeye yakın (0,3 m): kuvvet 60 N"
   },
   "b": {
@@ -52,7 +52,7 @@
     "Kuvvet: 20 N"
    ],
    "bar": 0.33,
-   "say": "Kapının ucundan itince aynı tork için yalnızca yirmi newton yeter.",
+   "say": "Kapının ucundan, doksan santimden itersen yalnızca yirmi newton yeter.",
    "ozet": "Kapının ucu (0,9 m): kuvvet 20 N"
   },
   "sonuc": "Kuvvet kolu 3 kat uzayınca gereken kuvvet 3 kat azalır.",
@@ -72,7 +72,7 @@
     "Artış: 1 °C"
    ],
    "bar": 0.2,
-   "say": "Bir kilogram suya dört bin iki yüz joule ısı verirsek sıcaklığı yalnızca bir derece artar, çünkü suyun özısısı büyüktür.",
+   "say": "Bir kilogram suya dört bin iki yüz joule verirsen, sıcaklığı yalnızca bir derece artar.",
    "ozet": "1 kg su: 4200 J → yalnızca 1 °C"
   },
   "b": {
@@ -82,7 +82,7 @@
     "Artış: ≈ 5 °C"
    ],
    "bar": 1.0,
-   "say": "Aynı ısıyı alan bir kilogram kum yaklaşık beş derece ısınır, çünkü kumun özısısı küçüktür.",
+   "say": "Aynı ısıyla bir kilogram kum, yaklaşık beş derece ısınır.",
    "ozet": "1 kg kum: 4200 J → yaklaşık 5 °C"
   },
   "sonuc": "Özısısı küçük olan çabuk ısınır, çabuk soğur. Su ise yavaş ısınır.",
@@ -102,7 +102,7 @@
     "Kuvvet: ≈ 3000 N"
    ],
    "bar": 1.0,
-   "say": "Altmış kilogramlık biri yaklaşık beş metre bölü saniye hızla iner. Dizleri sertse yüzde bir saniyede durur ve ortalama kuvvet yaklaşık üç bin newton olur.",
+   "say": "Altmış kilogramlık biri beş metre bölü saniyeyle iner. Dizi sertse yüzde bir saniyede durur: kuvvet yaklaşık üç bin newton.",
    "ozet": "Dizler sert, 0,1 s: kuvvet ≈ 3000 N"
   },
   "b": {
@@ -112,7 +112,7 @@
     "Kuvvet: ≈ 750 N"
    ],
    "bar": 0.25,
-   "say": "Dizlerini bükünce dört kat uzun sürede durur ve kuvvet yaklaşık yedi yüz elli newton olur.",
+   "say": "Dizini bükünce dört kat uzun sürede durur: kuvvet yaklaşık yedi yüz elli newton.",
    "ozet": "Dizler bükük, 0,4 s: kuvvet ≈ 750 N"
   },
   "sonuc": "Durma süresi 4 kat uzayınca ortalama kuvvet 4 kat azalır.",
@@ -142,7 +142,7 @@
     "Süre: ≈ 0,67 s"
    ],
    "bar": 0.23,
-   "say": "Suda ise bin beş yüz metre bölü saniye. Aynı yol yaklaşık sıfır virgül altmış yedi saniyede alınır.",
+   "say": "Suda bin beş yüz metre bölü saniye. Aynı yol yarım saniyeden biraz fazla.",
    "ozet": "Suda (1500 m/s): 1 km için ≈ 0,67 s"
   },
   "sonuc": "Ses suda yaklaşık 4,4 kat hızlı gider.",
@@ -162,7 +162,7 @@
     "Kuvvet: 600 N"
    ],
    "bar": 1.0,
-   "say": "Yükü düz yukarı kaldırırsak altı yüz newton kuvvetle iki metre çıkarız: iş bin iki yüz joule.",
+   "say": "Yükü düz kaldırırsan altı yüz newton kuvvet, iki metre yol: iş bin iki yüz joule.",
    "ozet": "Düz kaldırma: 600 N × 2 m = 1200 J"
   },
   "b": {
@@ -172,7 +172,7 @@
     "Kuvvet: 200 N"
    ],
    "bar": 0.33,
-   "say": "Sürtünmesiz altı metrelik rampada yalnızca iki yüz newton yeter, ama yol altı metre olur: iş yine bin iki yüz joule.",
+   "say": "Altı metrelik sürtünmesiz rampada yalnızca iki yüz newton yeter, ama yol altı metre: iş yine bin iki yüz joule.",
    "ozet": "6 m rampa: 200 N × 6 m = 1200 J"
   },
   "sonuc": "Kuvvet 3 kat azalır, yol 3 kat uzar. İş aynı kalır.",
@@ -192,7 +192,7 @@
     "Her ampulin gücü: 6 W"
    ],
    "bar": 0.25,
-   "say": "On iki voltluk kaynağa altışar ohmluk iki ampulü seri bağlarsak her birine altı volt düşer ve her biri altı watt harcar.",
+   "say": "Seri bağlarsan, on iki volt iki ampule bölünür. Her birine altı volt düşer, altı watt harcar.",
    "ozet": "Seri: her ampul 6 V, 6 W (loş yanar)"
   },
   "b": {
@@ -202,7 +202,7 @@
     "Her ampulin gücü: 24 W"
    ],
    "bar": 1.0,
-   "say": "Paralel bağlarsak her ampul on iki voltun hepsini alır ve yirmi dört watt harcar.",
+   "say": "Paralel bağlarsan her ampul on iki voltu alır ve yirmi dört watt harcar.",
    "ozet": "Paralel: her ampul 12 V, 24 W (tam parlak)"
   },
   "sonuc": "Paralelde her ampul tam gerilim alır. Biri patlasa diğeri yanar.",
