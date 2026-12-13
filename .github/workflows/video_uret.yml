@@ -19,7 +19,7 @@ jobs:
 
       - name: Font ve kütüphaneleri kur
         run: |
-          sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
+          sudo apt-get update && sudo apt-get install -y fonts-dejavu-core ffmpeg
           pip install google-genai google-api-python-client google-auth edge-tts Pillow
 
       - name: Stok kontrol et ve video üret
