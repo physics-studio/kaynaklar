@@ -1,0 +1,14 @@
+🛠️ Rampa işi azaltır mı?
+
+Sence 600 N'luk yükü 2 m yukarı çıkarırken rampa kullanırsak iş azalır mı?
+
+Herkes "rampa işimizi azaltıyor" diyor ama...
+Düz kaldırma: 600 N × 2 m = 1200 J ✅
+6 m rampa: 200 N × 6 m = 1200 J ✅
+
+Kuvvet 3 kat azalır, yol 3 kat uzar. İş aynı kalır.
+
+Takip edip beğenirsen sevinirim 🙏
+
+Konu - İş / Basit Makineler
+#yks #tytfizik #fizik #is #physicsstudio

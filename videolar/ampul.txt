@@ -1,0 +1,14 @@
+💡 Evde prizler neden paralel bağlı?
+
+Sence iki ampulü seri bağlarsak parlaklık nasıl değişir?
+
+Herkes "seri ya da paralel, ampul aynı yanar" diyor ama...
+Seri: her ampul 6 V, 6 W (loş yanar) ✅
+Paralel: her ampul 12 V, 24 W (tam parlak) ✅
+
+Paralelde her ampul tam gerilim alır. Biri patlasa diğeri yanar.
+
+Takip edip beğenirsen sevinirim 🙏
+
+Konu - Elektrik Devreleri / Seri - Paralel
+#yks #tytfizik #fizik #elektrik #physicsstudio
