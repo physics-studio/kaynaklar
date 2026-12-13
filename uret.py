@@ -44,7 +44,7 @@ def font_bul():
 FONT_YOLU = font_bul()
 
 
-OLCEK = 1.2 if "Caveat" in FONT_YOLU else 1.0
+OLCEK = 1.3 if "Caveat" in FONT_YOLU else 1.0
 
 
 def font(boyut, kalin=True):
@@ -130,13 +130,13 @@ def kart(d, x, y, w, h, etiket, satirlar, bar, renk, t, a, b):
     for gy in range(y + 16, y + h - 16, 40):
         d.line([(x + 16, gy), (x + w - 16, gy)], fill=(226, 232, 242), width=1)
     ara = (b - a) / (len(satirlar) + 2)
-    tb = 66
+    tb = 72
     f_e = font(int(tb * o))
     while f_e.getlength(etiket) > w - 100 and tb > 24:
         tb -= 2
         f_e = font(int(tb * o))
     d.text((x + 50, y + 44 * o), yazi_orani(etiket, a, a + ara, t), font=f_e, fill=renk)
-    lb = 54
+    lb = 60
     f_l = font(int(lb * o), False)
     while max(f_l.getlength(s) for s in satirlar) > w - 100 and lb > 22:
         lb -= 2
@@ -157,7 +157,7 @@ def kare_ciz(zemin, k, t, pl):
     e0, e1, e2, e3 = pl
     img = zemin.copy()
     d = ImageDraw.Draw(img)
-    f_b = font(80)
+    f_b = font(86)
     baslik_satirlari = sar(k["baslik"], f_b, 800)
     y = 150
     toplam = " ".join(baslik_satirlari)
@@ -166,19 +166,19 @@ def kare_ciz(zemin, k, t, pl):
         d.text((190, y), s[:max(0, kalan)], font=f_b, fill=INK)
         kalan -= len(s) + 1
         y += yuk(f_b)
-    f_s = font(52, False)
+    f_s = font(56, False)
     y += 10
     kalan = len(yazi_orani(k["soru"], e0 * 0.6, e0 + 0.02, t))
     for s in sar(k["soru"], f_s, 800):
         d.text((190, y), s[:max(0, kalan)], font=f_s, fill=RED)
         kalan -= len(s) + 1
         y += yuk(f_s)
-    f_c = font(58)
+    f_c = font(64)
     sonuc_satirlari = sar(k["sonuc"], f_c, 800)
     sonuc_h = len(sonuc_satirlari) * yuk(f_c) + 30
     ky = y + 24
     bos = 1700 - ky - sonuc_h - 40
-    kh = int(max(250, min(400, bos / 2)))
+    kh = int(max(250, min(440, (bos - 40) / 2)))
     kart(d, 190, ky, 790, kh, k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, e0, e1 - 0.01)
     kart(d, 190, ky + kh + 40, 790, kh, k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, e1, e2 - 0.01)
     sy = ky + 2 * kh + 80
@@ -198,7 +198,7 @@ def parcalar(k):
 
 async def ses_uret(metin, yol, ses="tr-TR-AhmetNeural"):
     import edge_tts
-    await edge_tts.Communicate(metin, ses, rate="+8%").save(yol)
+    await edge_tts.Communicate(metin, ses, rate="+15%").save(yol)
 
 
 def sure_olc(yol):
@@ -223,7 +223,7 @@ def video_uret(k, cikis="videolar"):
     gecici = f"/tmp/ps_{k['id']}"
     os.makedirs(gecici, exist_ok=True)
     mp3 = f"{gecici}/ses.mp3"
-    PAD, SON = 0.3, 1.6
+    PAD, SON = 0.2, 1.2
     sureler, dosyalar = [], []
     for i, metin in enumerate(parcalar(k)):
         yol = f"{gecici}/p{i}.mp3"
