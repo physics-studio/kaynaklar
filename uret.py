@@ -44,7 +44,7 @@ def font_bul():
 FONT_YOLU = font_bul()
 
 
-OLCEK = 1.3 if "Caveat" in FONT_YOLU else 1.0
+OLCEK = 1.25 if "Caveat" in FONT_YOLU else 1.0
 
 
 def font(boyut, kalin=True):
@@ -59,6 +59,16 @@ def font(boyut, kalin=True):
 def yuk(f):
     a, d = f.getmetrics()
     return int((a + d) * 0.98)
+
+
+def sigdir(metin, taban, kalin, maxsat, enaz, genislik=800):
+    """Metin maxsat satira sigana kadar fontu kucultur."""
+    b = taban
+    f = font(b, kalin)
+    while len(sar(metin, f, genislik)) > maxsat and b > enaz:
+        b -= 4
+        f = font(b, kalin)
+    return f
 
 
 def sar(metin, f, genislik):
@@ -130,13 +140,13 @@ def kart(d, x, y, w, h, etiket, satirlar, bar, renk, t, a, b):
     for gy in range(y + 16, y + h - 16, 40):
         d.line([(x + 16, gy), (x + w - 16, gy)], fill=(226, 232, 242), width=1)
     ara = (b - a) / (len(satirlar) + 2)
-    tb = 72
+    tb = 64
     f_e = font(int(tb * o))
     while f_e.getlength(etiket) > w - 100 and tb > 24:
         tb -= 2
         f_e = font(int(tb * o))
     d.text((x + 50, y + 44 * o), yazi_orani(etiket, a, a + ara, t), font=f_e, fill=renk)
-    lb = 60
+    lb = 52
     f_l = font(int(lb * o), False)
     while max(f_l.getlength(s) for s in satirlar) > w - 100 and lb > 22:
         lb -= 2
@@ -145,7 +155,7 @@ def kart(d, x, y, w, h, etiket, satirlar, bar, renk, t, a, b):
     for i, s in enumerate(satirlar):
         d.text((x + 50, yy), yazi_orani(s, a + ara * (i + 1), a + ara * (i + 2), t), font=f_l, fill=INK)
         yy += yuk(f_l) + 2 * o
-    bx, by, bw, bh = x + 50, y + h - 84 * o, w - 100, 36 * o
+    bx, by, bw, bh = x + 50, y + h - 76 * o, w - 100, 32 * o
     d.rounded_rectangle((bx, by, bx + bw, by + bh), 17, fill=(224, 228, 238))
     dolu = max(0.0, min(1.0, (t - (b - 2 * ara)) / (2 * ara))) * bar
     if dolu > 0:
@@ -157,7 +167,7 @@ def kare_ciz(zemin, k, t, pl):
     e0, e1, e2, e3 = pl
     img = zemin.copy()
     d = ImageDraw.Draw(img)
-    f_b = font(86)
+    f_b = sigdir(k["baslik"], 86, True, 2, 56)
     baslik_satirlari = sar(k["baslik"], f_b, 800)
     y = 150
     toplam = " ".join(baslik_satirlari)
@@ -166,14 +176,14 @@ def kare_ciz(zemin, k, t, pl):
         d.text((190, y), s[:max(0, kalan)], font=f_b, fill=INK)
         kalan -= len(s) + 1
         y += yuk(f_b)
-    f_s = font(56, False)
+    f_s = sigdir(k["soru"], 56, False, 2, 40)
     y += 10
     kalan = len(yazi_orani(k["soru"], e0 * 0.6, e0 + 0.02, t))
     for s in sar(k["soru"], f_s, 800):
         d.text((190, y), s[:max(0, kalan)], font=f_s, fill=RED)
         kalan -= len(s) + 1
         y += yuk(f_s)
-    f_c = font(64)
+    f_c = sigdir(k["sonuc"], 64, True, 3, 44)
     sonuc_satirlari = sar(k["sonuc"], f_c, 800)
     sonuc_h = len(sonuc_satirlari) * yuk(f_c) + 30
     ky = y + 24
