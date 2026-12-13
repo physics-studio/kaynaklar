@@ -1,0 +1,212 @@
+[
+ {
+  "id": "salincak",
+  "emoji": "🎠",
+  "baslik": "Salıncakta ağır çocuk daha yavaş mı sallanır?",
+  "soru": "Sence 30 kg'lık çocuk mu, 60 kg'lık çocuk mu daha hızlı sallanır?",
+  "yanlis": "ağır olan daha yavaş sallanır",
+  "a": {
+   "etiket": "30 kg çocuk",
+   "satirlar": [
+    "İp uzunluğu: 2 m",
+    "Periyot: ≈ 2,84 s"
+   ],
+   "bar": 0.5,
+   "say": "Otuz kilogramlık çocukta, ip uzunluğu iki metre ise, bir sallanma yaklaşık iki virgül seksen dört saniye sürer.",
+   "ozet": "30 kg: ip 2 m → periyot ≈ 2,84 s"
+  },
+  "b": {
+   "etiket": "60 kg çocuk",
+   "satirlar": [
+    "İp uzunluğu: 2 m",
+    "Periyot: ≈ 2,84 s"
+   ],
+   "bar": 0.5,
+   "say": "Altmış kilogramlık çocukta da süre aynı: yaklaşık iki virgül seksen dört saniye.",
+   "ozet": "60 kg: ip 2 m → periyot ≈ 2,84 s"
+  },
+  "sonuc": "Kütle hiç etkilemez! Periyot yalnızca ip uzunluğuna ve yerçekimine bağlıdır.",
+  "konu": "Basit Sarkaç / Periyot",
+  "etiket": "sarkac"
+ },
+ {
+  "id": "kapi",
+  "emoji": "🚪",
+  "baslik": "Kapıyı menteşeden uzak itmek neden kolay?",
+  "soru": "Sence kapıyı menteşeye yakın mı, uzaktan mı itmek daha az güç ister?",
+  "yanlis": "fark etmez, kapı aynı kapı",
+  "a": {
+   "etiket": "Yakın, 0,3 m",
+   "satirlar": [
+    "Gereken tork: 18 N·m",
+    "Kuvvet: 60 N"
+   ],
+   "bar": 1.0,
+   "say": "Menteşeye otuz santim yakınken on sekiz newton metre tork için altmış newton kuvvet gerekir.",
+   "ozet": "Menteşeye yakın (0,3 m): kuvvet 60 N"
+  },
+  "b": {
+   "etiket": "Uçta, 0,9 m",
+   "satirlar": [
+    "Gereken tork: 18 N·m",
+    "Kuvvet: 20 N"
+   ],
+   "bar": 0.33,
+   "say": "Kapının ucundan itince aynı tork için yalnızca yirmi newton yeter.",
+   "ozet": "Kapının ucu (0,9 m): kuvvet 20 N"
+  },
+  "sonuc": "Kuvvet kolu 3 kat uzayınca gereken kuvvet 3 kat azalır.",
+  "konu": "Tork / Kuvvet Kolu",
+  "etiket": "tork"
+ },
+ {
+  "id": "kumsal",
+  "emoji": "🏖️",
+  "baslik": "Kum neden sudan çabuk ısınır?",
+  "soru": "Sence aynı ısıyı alan su ile kum aynı kadar mı ısınır?",
+  "yanlis": "ikisi de aynı kadar ısınır",
+  "a": {
+   "etiket": "1 kg su",
+   "satirlar": [
+    "Verilen ısı: 4200 J",
+    "Artış: 1 °C"
+   ],
+   "bar": 0.2,
+   "say": "Bir kilogram suya dört bin iki yüz joule ısı verirsek sıcaklığı yalnızca bir derece artar, çünkü suyun özısısı büyüktür.",
+   "ozet": "1 kg su: 4200 J → yalnızca 1 °C"
+  },
+  "b": {
+   "etiket": "1 kg kum",
+   "satirlar": [
+    "Verilen ısı: 4200 J",
+    "Artış: ≈ 5 °C"
+   ],
+   "bar": 1.0,
+   "say": "Aynı ısıyı alan bir kilogram kum yaklaşık beş derece ısınır, çünkü kumun özısısı küçüktür.",
+   "ozet": "1 kg kum: 4200 J → yaklaşık 5 °C"
+  },
+  "sonuc": "Özısısı küçük olan çabuk ısınır, çabuk soğur. Su ise yavaş ısınır.",
+  "konu": "Özısı / Isı Alışverişi",
+  "etiket": "isi"
+ },
+ {
+  "id": "diz",
+  "emoji": "🦵",
+  "baslik": "Yüksekten atlayınca dizler neden bükülür?",
+  "soru": "Sence 1,25 m yükseklikten inerken dizi bükmek neden önemli?",
+  "yanlis": "dizi bükmek sadece alışkanlık",
+  "a": {
+   "etiket": "Dizler sert, 0,1 s",
+   "satirlar": [
+    "60 kg, hız ≈ 5 m/s",
+    "Kuvvet: ≈ 3000 N"
+   ],
+   "bar": 1.0,
+   "say": "Altmış kilogramlık biri yaklaşık beş metre bölü saniye hızla iner. Dizleri sertse yüzde bir saniyede durur ve ortalama kuvvet yaklaşık üç bin newton olur.",
+   "ozet": "Dizler sert, 0,1 s: kuvvet ≈ 3000 N"
+  },
+  "b": {
+   "etiket": "Dizler bükük, 0,4 s",
+   "satirlar": [
+    "60 kg, hız ≈ 5 m/s",
+    "Kuvvet: ≈ 750 N"
+   ],
+   "bar": 0.25,
+   "say": "Dizlerini bükünce dört kat uzun sürede durur ve kuvvet yaklaşık yedi yüz elli newton olur.",
+   "ozet": "Dizler bükük, 0,4 s: kuvvet ≈ 750 N"
+  },
+  "sonuc": "Durma süresi 4 kat uzayınca ortalama kuvvet 4 kat azalır.",
+  "konu": "İtme ve Momentum",
+  "etiket": "momentum"
+ },
+ {
+  "id": "ses_suda",
+  "emoji": "🌊",
+  "baslik": "Ses suda mı havada mı daha hızlı?",
+  "soru": "Sence 1 km öteden gelen ses sana kaç saniyede ulaşır?",
+  "yanlis": "ses her yerde aynı hızda gider",
+  "a": {
+   "etiket": "Havada, 340 m/s",
+   "satirlar": [
+    "Yol: 1000 m",
+    "Süre: ≈ 2,9 s"
+   ],
+   "bar": 1.0,
+   "say": "Havada ses saniyede üç yüz kırk metre gider. Bir kilometre için yaklaşık iki virgül dokuz saniye.",
+   "ozet": "Havada (340 m/s): 1 km için ≈ 2,9 s"
+  },
+  "b": {
+   "etiket": "Suda, 1500 m/s",
+   "satirlar": [
+    "Yol: 1000 m",
+    "Süre: ≈ 0,67 s"
+   ],
+   "bar": 0.23,
+   "say": "Suda ise bin beş yüz metre bölü saniye. Aynı yol yaklaşık sıfır virgül altmış yedi saniyede alınır.",
+   "ozet": "Suda (1500 m/s): 1 km için ≈ 0,67 s"
+  },
+  "sonuc": "Ses suda yaklaşık 4,4 kat hızlı gider.",
+  "konu": "Ses Dalgalarının Yayılması",
+  "etiket": "ses"
+ },
+ {
+  "id": "rampa",
+  "emoji": "🛠️",
+  "baslik": "Rampa işi azaltır mı?",
+  "soru": "Sence 600 N'luk yükü 2 m yukarı çıkarırken rampa kullanırsak iş azalır mı?",
+  "yanlis": "rampa işimizi azaltıyor",
+  "a": {
+   "etiket": "Düz kaldırma, 2 m",
+   "satirlar": [
+    "İş: 600 × 2 = 1200 J",
+    "Kuvvet: 600 N"
+   ],
+   "bar": 1.0,
+   "say": "Yükü düz yukarı kaldırırsak altı yüz newton kuvvetle iki metre çıkarız: iş bin iki yüz joule.",
+   "ozet": "Düz kaldırma: 600 N × 2 m = 1200 J"
+  },
+  "b": {
+   "etiket": "6 m rampa",
+   "satirlar": [
+    "İş: 200 × 6 = 1200 J",
+    "Kuvvet: 200 N"
+   ],
+   "bar": 0.33,
+   "say": "Sürtünmesiz altı metrelik rampada yalnızca iki yüz newton yeter, ama yol altı metre olur: iş yine bin iki yüz joule.",
+   "ozet": "6 m rampa: 200 N × 6 m = 1200 J"
+  },
+  "sonuc": "Kuvvet 3 kat azalır, yol 3 kat uzar. İş aynı kalır.",
+  "konu": "İş / Basit Makineler",
+  "etiket": "is"
+ },
+ {
+  "id": "ampul",
+  "emoji": "💡",
+  "baslik": "Evde prizler neden paralel bağlı?",
+  "soru": "Sence iki ampulü seri bağlarsak parlaklık nasıl değişir?",
+  "yanlis": "seri ya da paralel, ampul aynı yanar",
+  "a": {
+   "etiket": "Seri bağlı",
+   "satirlar": [
+    "Her ampulde: 6 V",
+    "Her ampulin gücü: 6 W"
+   ],
+   "bar": 0.25,
+   "say": "On iki voltluk kaynağa altışar ohmluk iki ampulü seri bağlarsak her birine altı volt düşer ve her biri altı watt harcar.",
+   "ozet": "Seri: her ampul 6 V, 6 W (loş yanar)"
+  },
+  "b": {
+   "etiket": "Paralel bağlı",
+   "satirlar": [
+    "Her ampulde: 12 V",
+    "Her ampulin gücü: 24 W"
+   ],
+   "bar": 1.0,
+   "say": "Paralel bağlarsak her ampul on iki voltun hepsini alır ve yirmi dört watt harcar.",
+   "ozet": "Paralel: her ampul 12 V, 24 W (tam parlak)"
+  },
+  "sonuc": "Paralelde her ampul tam gerilim alır. Biri patlasa diğeri yanar.",
+  "konu": "Elektrik Devreleri / Seri - Paralel",
+  "etiket": "elektrik"
+ }
+]
