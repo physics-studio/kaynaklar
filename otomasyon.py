@@ -1,21 +1,23 @@
 import os
 import json
+import base64
 import asyncio
 import textwrap
 import subprocess
 from datetime import datetime
+import requests
 from PIL import Image, ImageDraw, ImageFont
 import edge_tts
 from google import genai
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
-from googleapiclient.http import MediaFileUpload
 
 # Ayarlar
-MIN_STOK = 5  # Klasördeki video sayısı bunun altındaysa yeni video üretilir
+MIN_STOK = 5
 FOLDER_ID = os.environ["DRIVE_FOLDER_ID"]
 GEMINI_KEY = os.environ["GEMINI_API_KEY"]
 CREDS_JSON = json.loads(os.environ["GDRIVE_CREDENTIALS"])
+WEBHOOK_URL = os.environ["DRIVE_WEBHOOK_URL"]
 
 def drive_baglan():
     creds = service_account.Credentials.from_service_account_info(
@@ -37,7 +39,6 @@ def senaryo_uret():
     )
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
-
         contents=prompt
     )
     return response.text.strip()
@@ -67,12 +68,17 @@ def video_birlestir(gorsel="kare.png", ses="ses.mp3", cikti="video.mp4"):
     ]
     subprocess.run(cmd, check=True)
 
-def drive_yukle(service, dosya_yolu):
+def drive_yukle(dosya_yolu):
     tarih = datetime.now().strftime("%Y%m%d_%H%M")
     dosya_adi = f"oto_video_{tarih}.mp4"
-    meta = {"name": dosya_adi, "parents": [FOLDER_ID]}
-    media = MediaFileUpload(dosya_yolu, mimetype="video/mp4")
-    service.files().create(body=meta, media_body=media, fields="id").execute()
+    with open(dosya_yolu, "rb") as f:
+        icerik_b64 = base64.b64encode(f.read()).decode("utf-8")
+    res = requests.post(
+        WEBHOOK_URL,
+        json={"ad": dosya_adi, "icerik": icerik_b64},
+        timeout=120
+    )
+    res.raise_for_status()
     print(f"Başarıyla yüklendi: {dosya_adi}")
 
 def main():
@@ -89,7 +95,7 @@ def main():
     asyncio.run(ses_uret(metin))
     gorsel_uret(metin)
     video_birlestir()
-    drive_yukle(service, "video.mp4")
+    drive_yukle("video.mp4")
 
 if __name__ == "__main__":
     main()
