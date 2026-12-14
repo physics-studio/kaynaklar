@@ -9,6 +9,14 @@ from PIL import Image, ImageDraw
 INK = (33, 52, 160)
 RED = (196, 48, 40)
 GRAY = (90, 90, 100)
+BG = (252, 252, 250)
+GRID = (230, 235, 244)
+
+
+def tema_ayarla(bg, grid, gray, ink, red):
+    global BG, GRID, GRAY, INK, RED
+    BG, GRID, GRAY, INK, RED = bg, grid, gray, ink, red
+
 SKIN = (60, 60, 70)
 WOOD = (176, 128, 80)
 
@@ -224,7 +232,7 @@ def sahne_ampul(d, W, H, v, lt, f):
     nab = 0.1 * math.sin(lt * 5)
     if v == "a":  # seri
         d.line([(x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0)], fill=GRAY, width=lw)
-        d.rectangle((x0 - 30, (y0 + y1) / 2 - 36, x0 + 30, (y0 + y1) / 2 + 36), fill=(252, 252, 250))
+        d.rectangle((x0 - 30, (y0 + y1) / 2 - 36, x0 + 30, (y0 + y1) / 2 + 36), fill=BG)
         pil_batarya(d, x0, (y0 + y1) / 2, H)
         yazi(d, (x0 + 70, (y0 + y1) / 2), "12 V", f, GRAY)
         pil(d, W * 0.38, y0, W * 0.07, 0.2 + nab * 0.1)
@@ -234,7 +242,7 @@ def sahne_ampul(d, W, H, v, lt, f):
         d.line([(x0, y0), (x1, y0)], fill=GRAY, width=lw)
         d.line([(x0, y1), (x1, y1)], fill=GRAY, width=lw)
         d.line([(x0, y0), (x0, y1)], fill=GRAY, width=lw)
-        d.rectangle((x0 - 30, (y0 + y1) / 2 - 36, x0 + 30, (y0 + y1) / 2 + 36), fill=(252, 252, 250))
+        d.rectangle((x0 - 30, (y0 + y1) / 2 - 36, x0 + 30, (y0 + y1) / 2 + 36), fill=BG)
         pil_batarya(d, x0, (y0 + y1) / 2, H)
         yazi(d, (x0 + 70, (y0 + y1) / 2 - 0), "12 V", f, GRAY)
         for bx in (W * 0.45, W * 0.78):
@@ -292,12 +300,12 @@ SAHNELER = {
 
 def sahne_ciz(konu_id, v, w, h, lt, font_fn, S=2):
     """w x h boyutunda sahne goruntusu dondurur (2x cizilip kucultulur)."""
-    img = Image.new("RGB", (w * S, h * S), (252, 252, 250))
+    img = Image.new("RGB", (w * S, h * S), BG)
     d = ImageDraw.Draw(img)
     for gx in range(0, w * S, 40 * S):
-        d.line([(gx, 0), (gx, h * S)], fill=(230, 235, 244), width=1)
+        d.line([(gx, 0), (gx, h * S)], fill=GRID, width=1)
     for gy in range(0, h * S, 40 * S):
-        d.line([(0, gy), (w * S, gy)], fill=(230, 235, 244), width=1)
+        d.line([(0, gy), (w * S, gy)], fill=GRID, width=1)
     f = font_fn(int(0.125 * w * S / 1.25), True)
     SAHNELER[konu_id](d, w * S, h * S, v, lt, f)
     return img.resize((w, h), Image.LANCZOS)

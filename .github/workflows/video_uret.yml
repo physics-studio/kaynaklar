@@ -10,7 +10,7 @@ on:
         description: "Belirli konu kimliği (boş bırakırsan sıradaki konular)"
         default: ""
       tema:
-        description: "Görünüm: defter, newton veya sinematik"
+        description: "Görünüm: tahta, newton, defter veya sinematik"
         default: "defter"
       motor:
         description: "Ses motoru: edge, piper veya gemini"
@@ -75,7 +75,7 @@ jobs:
           TEMA: ${{ inputs.tema }}
           SES_MOTORU: ${{ inputs.motor }}
           PIPER_SES: ${{ inputs.piper_ses }}
-          VIDEO_EK: ${{ format('{0}{1}{2}', inputs.tema == 'sinematik' && '_sin' || inputs.tema == 'newton' && '_newton' || '', inputs.motor == 'piper' && format('_{0}', inputs.piper_ses) || '', inputs.ses && format('_{0}', inputs.ses) || '') }}
+          VIDEO_EK: ${{ format('{0}{1}{2}', inputs.tema == 'sinematik' && '_sin' || inputs.tema == 'newton' && '_newton' || inputs.tema == 'tahta' && '_tahta' || '', inputs.motor == 'piper' && format('_{0}', inputs.piper_ses) || '', inputs.ses && format('_{0}', inputs.ses) || '') }}
         run: |
           if [ -n "${{ inputs.konu }}" ]; then
             python uret.py --konu "${{ inputs.konu }}"

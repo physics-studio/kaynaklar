@@ -168,9 +168,13 @@ def panel(img, d, x, y, pw, ph, kid, v, etiket, satirlar, bar, renk_, t, a, b, s
     """Hareketli sahne + altinda etiket, sayilar ve bar."""
     if t < a:
         return
-    d.rounded_rectangle((x + 8, y + 8, x + pw + 8, y + ph + 8), 30, fill=(60, 60, 66))
-    d.rounded_rectangle((x, y, x + pw, y + ph), 30, fill=(36, 38, 44))
-    d.rounded_rectangle((x + 12, y + 12, x + pw - 12, y + ph - 12), 20, fill=(252, 252, 250))
+    if TAHTA:
+        d.rounded_rectangle((x, y, x + pw, y + ph), 22, fill=BOARD, outline=CH_BEYAZ, width=4)
+        d.rounded_rectangle((x + 7, y + 7, x + pw - 7, y + ph - 7), 18, outline=(150, 180, 166), width=2)
+    else:
+        d.rounded_rectangle((x + 8, y + 8, x + pw + 8, y + ph + 8), 30, fill=(60, 60, 66))
+        d.rounded_rectangle((x, y, x + pw, y + ph), 30, fill=(36, 38, 44))
+        d.rounded_rectangle((x + 12, y + 12, x + pw - 12, y + ph - 12), 20, fill=(252, 252, 250))
     tb = 46
     f_e = font(tb)
     while f_e.getlength(etiket) > pw - 50 and tb > 22:
@@ -191,10 +195,10 @@ def panel(img, d, x, y, pw, ph, kid, v, etiket, satirlar, bar, renk_, t, a, b, s
     d.text((x + 26, yy), yazi_orani(etiket, a, a + ara, t), font=f_e, fill=renk_)
     yy += yuk(f_e)
     for i, s in enumerate(satirlar):
-        d.text((x + 26, yy), yazi_orani(s, a + ara * (i + 1), a + ara * (i + 2), t), font=f_l, fill=INK)
+        d.text((x + 26, yy), yazi_orani(s, a + ara * (i + 1), a + ara * (i + 2), t), font=f_l, fill=(CH_BEYAZ if TAHTA else INK))
         yy += yuk(f_l) + 2
     bx, by, bw, bh = x + 26, y + ph - 44, pw - 52, 24
-    d.rounded_rectangle((bx, by, bx + bw, by + bh), 12, fill=(224, 228, 238))
+    d.rounded_rectangle((bx, by, bx + bw, by + bh), 12, fill=((50, 86, 74) if TAHTA else (224, 228, 238)))
     dolu = max(0.0, min(1.0, (t - (b - 2 * ara)) / (2 * ara))) * bar
     if dolu > 0:
         d.rounded_rectangle((bx, by, bx + max(bh, bw * dolu), by + bh), 12, fill=renk_)
@@ -425,40 +429,87 @@ def kare_ciz_sin(zemin, k, t, pl, sure=15.0):
     return img
 
 
-NEWTON = os.environ.get("TEMA", "") == "newton"
+NEWTON = os.environ.get("TEMA", "") in ("newton", "tahta")
+TAHTA = os.environ.get("TEMA", "") == "tahta"
+BOARD = (30, 62, 52)
+CH_BEYAZ = (242, 242, 234)
+CH_SARI = (250, 226, 120)
+CH_PEMBE = (250, 150, 150)
+CH_MAVI = (140, 198, 250)
+if TAHTA:
+    INK, RED = CH_MAVI, CH_PEMBE
+    sahne.tema_ayarla(BOARD, (40, 76, 64), (226, 226, 216), CH_MAVI, CH_PEMBE)
+
+
+def arka_plan_tahta():
+    """Okul tahtasi: yesil tahta, tebesir tozu, tahta cerceve, alt rafta tebesir."""
+    import random
+    from PIL import ImageFilter
+    rnd = random.Random(7)
+    img = Image.new("RGB", (W, H), (96, 62, 38))  # cerceve
+    d = ImageDraw.Draw(img)
+    for y in range(0, H, 10):  # cerceve damari
+        d.line([(0, y), (W, y)], fill=(90 + (y // 10) % 3 * 5, 58, 34), width=2)
+    tahta = Image.new("RGB", (W - 70, 1790 - 40), BOARD)
+    td = ImageDraw.Draw(tahta)
+    toz = Image.new("L", tahta.size, 0)
+    zd = ImageDraw.Draw(toz)
+    for _ in range(26):  # silinmis tebesir izleri
+        x, y = rnd.randint(0, tahta.width), rnd.randint(0, tahta.height)
+        zd.ellipse((x - rnd.randint(60, 220), y - rnd.randint(20, 60), x + rnd.randint(60, 220), y + rnd.randint(20, 60)), fill=rnd.randint(8, 22))
+    toz = toz.filter(ImageFilter.GaussianBlur(34))
+    tahta = Image.composite(Image.new("RGB", tahta.size, (120, 150, 136)), tahta, toz)
+    img.paste(tahta, (35, 40))
+    d = ImageDraw.Draw(img)
+    d.rectangle((35, 40, W - 35, 1790), outline=(70, 44, 26), width=6)
+    # alt raf
+    d.rectangle((0, 1790, W, H), fill=(120, 80, 48))
+    d.rectangle((0, 1790, W, 1812), fill=(150, 104, 66))
+    for tx, tw, col in ((130, 70, CH_BEYAZ), (220, 56, CH_SARI), (300, 64, CH_PEMBE)):
+        d.rounded_rectangle((tx, 1768, tx + tw, 1790), 6, fill=col)
+    d.rounded_rectangle((420, 1764, 540, 1790), 6, fill=(60, 60, 66))  # silgi
+    d.rounded_rectangle((420, 1764, 540, 1776), 6, fill=(200, 190, 120))
+    d.text((120, 1826), "@physics.studio0", font=font(46, False), fill=CH_BEYAZ)
+    return img
 
 
 def kare_ciz_newton(zemin, k, t, pl, sure, agiz):
-    """Defter + sag altta konusan Newton karikaturu."""
+    """Defter veya tahta + sag altta konusan Newton karikaturu."""
     import newton
     e0, e1, e2, e3 = pl
     img = zemin.copy()
     d = ImageDraw.Draw(img)
-    f_b = sigdir(k["baslik"], 86, True, 2, 56)
-    y = 150
-    toplam = " ".join(sar(k["baslik"], f_b, 800))
-    kalan = len(yazi_orani(toplam, 0.01, e0 * 0.85, t))
-    for s in sar(k["baslik"], f_b, 800):
-        d.text((190, y), s[:max(0, kalan)], font=f_b, fill=INK)
+    mx = 110 if TAHTA else 190
+    px = 110 if TAHTA else 180
+    pw = 410 if TAHTA else 395
+    gen = 860 if TAHTA else 800
+    rwid = 470 if TAHTA else 430
+    c_b = CH_BEYAZ if TAHTA else INK
+    c_s = CH_SARI if TAHTA else RED
+    f_b = sigdir(k["baslik"], 86, True, 2, 56, gen)
+    y = 110 if TAHTA else 150
+    satir_b = sar(k["baslik"], f_b, gen)
+    kalan = len(yazi_orani(" ".join(satir_b), 0.01, e0 * 0.85, t))
+    for s in satir_b:
+        d.text((mx, y), s[:max(0, kalan)], font=f_b, fill=c_b)
         kalan -= len(s) + 1
         y += yuk(f_b)
-    f_s = sigdir(k["soru"], 52, False, 2, 38)
+    f_s = sigdir(k["soru"], 52, False, 2, 38, gen)
     y += 6
     kalan = len(yazi_orani(k["soru"], e0 * 0.6, e0 + 0.02, t))
-    for s in sar(k["soru"], f_s, 800):
-        d.text((190, y), s[:max(0, kalan)], font=f_s, fill=RED)
+    for s in sar(k["soru"], f_s, gen):
+        d.text((mx, y), s[:max(0, kalan)], font=f_s, fill=c_s)
         kalan -= len(s) + 1
         y += yuk(f_s)
     ky = y + 20
     ph = int(min(900, 1385 - ky))
-    pw = 395
-    panel(img, d, 180, ky, pw, ph, k["id"], "a", k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, e0, e1 - 0.01, sure)
-    panel(img, d, 180 + pw + 30, ky, pw, ph, k["id"], "b", k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, e1, e2 - 0.01, sure)
-    f_c = sigdir(k["sonuc"], 50, True, 6, 32, 430)
+    panel(img, d, px, ky, pw, ph, k["id"], "a", k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, e0, e1 - 0.01, sure)
+    panel(img, d, px + pw + 30, ky, pw, ph, k["id"], "b", k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, e1, e2 - 0.01, sure)
+    f_c = sigdir(k["sonuc"], 50, True, 6, 32, rwid)
     sy = ky + ph + 40
     kalan = len(yazi_orani(k["sonuc"], e2, e3 - 0.01, t))
-    for s in sar(k["sonuc"], f_c, 430):
-        d.text((190, sy), s[:max(0, kalan)], font=f_c, fill=RED)
+    for s in sar(k["sonuc"], f_c, rwid):
+        d.text((mx, sy), s[:max(0, kalan)], font=f_c, fill=c_s)
         kalan -= len(s) + 1
         sy += yuk(f_c)
     newton.newton_koy(img, 640, 1395, agiz, t, 0.98, giris=min(1.0, t / 0.04))
@@ -640,7 +691,7 @@ def video_uret(k, cikis="videolar"):
         cum += x
         pl.append(cum / sure)
     n = int(sure * FPS)
-    zemin = arka_plan_sin() if SIN else arka_plan()
+    zemin = arka_plan_tahta() if TAHTA else (arka_plan_sin() if SIN else arka_plan())
     ciz = kare_ciz_sin if SIN else kare_ciz
     env = None
     if NEWTON:
