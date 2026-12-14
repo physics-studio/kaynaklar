@@ -260,6 +260,32 @@ CREAM = (238, 230, 216)
 SAYFA = (72, 440, 1008, 1770)  # defter sayfasi kutusu
 
 
+def masa_aksesuar(img):
+    """Masa gorseli yoksa: kupa ve gozluk cizer (2x ciziip kucultulur, golgeli)."""
+    from PIL import ImageFilter
+    S = 2
+    kat = Image.new("RGBA", (W * S, 520 * S), (0, 0, 0, 0))
+    gol = Image.new("L", kat.size, 0)
+    d, g = ImageDraw.Draw(kat), ImageDraw.Draw(gol)
+    cx, cy, r = 900 * S, 200 * S, 100 * S
+    g.ellipse((cx - r + 14 * S, cy - r + 22 * S, cx + r + 14 * S, cy + r + 22 * S), fill=210)
+    g.rounded_rectangle((cx + r - 10 * S, cy - 40 * S, cx + r + 70 * S, cy + 40 * S), 30 * S, fill=210)
+    d.rounded_rectangle((cx + r - 14 * S, cy - 42 * S, cx + r + 62 * S, cy + 42 * S), 30 * S, outline=(26, 40, 90), width=18 * S)
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(24, 40, 92))
+    d.ellipse((cx - r + 12 * S, cy - r + 12 * S, cx + r - 12 * S, cy + r - 12 * S), fill=(40, 62, 124))
+    d.ellipse((cx - r + 26 * S, cy - r + 26 * S, cx + r - 26 * S, cy + r - 26 * S), fill=(34, 20, 14))
+    d.ellipse((cx - 58 * S, cy - 70 * S, cx + 10 * S, cy - 36 * S), fill=(86, 52, 34))
+    # gozluk
+    for gx in (640, 760):
+        d.ellipse(((gx - 46) * S, 60 * S, (gx + 46) * S, 152 * S), outline=(190, 150, 90), width=5 * S)
+    d.arc((694 * S, 84 * S, 706 * S, 100 * S), 180, 360, fill=(190, 150, 90), width=4 * S)
+    d.line([(806 * S, 100 * S), (860 * S, 70 * S)], fill=(190, 150, 90), width=5 * S)
+    kat = kat.resize((W, 520), Image.LANCZOS)
+    gol = gol.resize((W, 520), Image.LANCZOS).filter(ImageFilter.GaussianBlur(14))
+    img.paste((0, 0, 0), (0, 0), gol.point(lambda v: v * 170 // 255))
+    img.paste(kat, (0, 0), kat)
+
+
 def arka_plan_sin():
     from PIL import ImageFilter
     if os.path.exists("arkaplan_masa.png"):
@@ -279,12 +305,15 @@ def arka_plan_sin():
         for i in range(0, H, 6):
             ton = 4 if (i // 6) % 2 else 0
             d.line([(0, i), (W, i)], fill=(30 + ton, 30 + ton, 34 + ton), width=3)
+    yedek_masa = not os.path.exists("arkaplan_masa.png")
     # vinyet + sicak isik
     maske = Image.new("L", (W, H), 0)
     ImageDraw.Draw(maske).ellipse((-200, 200, W + 200, H - 100), fill=255)
     maske = maske.filter(ImageFilter.GaussianBlur(220))
     koyu = Image.new("RGB", (W, H), (8, 8, 10))
     img = Image.composite(img, koyu, maske.point(lambda v: 70 + v * 185 // 255))
+    if yedek_masa:
+        masa_aksesuar(img)
     # sayfa golgesi + sayfa
     x0, y0, x1, y1 = SAYFA
     gol = Image.new("L", (W, H), 0)
@@ -319,8 +348,8 @@ def sin_baslik(img, d, k, t, e0):
     boyut = 96
     while boyut > 52:
         f = ImageFont.truetype(SERIF_B, boyut)
-        satirlar = textwrap.wrap(k["baslik"], width=max(8, int(900 / (boyut * 0.62))))
-        if len(satirlar) <= 2 and all(d.textlength(s, font=f) <= 900 for s in satirlar):
+        satirlar = textwrap.wrap(k["baslik"], width=max(8, int(760 / (boyut * 0.62))))
+        if len(satirlar) <= 2 and all(d.textlength(s, font=f) <= 780 for s in satirlar):
             break
         boyut -= 4
     f = ImageFont.truetype(SERIF_B, boyut)
@@ -381,6 +410,9 @@ def parcalar(k):
     return [k["baslik"], k["a"]["say"], k["b"]["say"], k["sonuc"]]
 
 
+_SON_CAGRI = 0.0
+
+
 def gemini_ses(metin, yol):
     """Gemini TTS (GEMINI_API_KEY ortam degiskeni). Basarisizsa istisna firlatir."""
     import base64, json, time, urllib.request, urllib.error, wave
@@ -398,8 +430,13 @@ def gemini_ses(metin, yol):
             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ses}}}}}).encode()
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     son = None
-    for deneme in range(4):
+    global _SON_CAGRI
+    bekle = 22 - (time.time() - _SON_CAGRI)
+    if bekle > 0:
+        time.sleep(bekle)
+    for deneme in range(5):
         try:
+            _SON_CAGRI = time.time()
             r = urllib.request.Request(url, data=govde, headers={
                 "Content-Type": "application/json", "x-goog-api-key": anahtar})
             with urllib.request.urlopen(r, timeout=120) as f:
@@ -414,7 +451,7 @@ def gemini_ses(metin, yol):
             return
         except urllib.error.HTTPError as e:
             son = f"HTTP {e.code}"
-            time.sleep(25 if e.code == 429 else 4)
+            time.sleep(30 if e.code == 429 else 4)
         except Exception as e:
             son = type(e).__name__
             time.sleep(4)
@@ -426,16 +463,21 @@ async def ses_uret(metin, yol, ses="tr-TR-AhmetNeural"):
     await edge_tts.Communicate(metin, ses, rate="+15%").save(yol)
 
 
-def ses_olustur(metin, yol):
-    if os.environ.get("GEMINI_API_KEY", "").strip():
+KAYNAK = []
+
+
+def ses_olustur(metin, yol, sadece_edge=False):
+    if not sadece_edge and os.environ.get("GEMINI_API_KEY", "").strip():
         try:
             gemini_ses(metin, yol)
             print("ses: gemini")
+            KAYNAK.append("g")
             return
         except Exception as e:
             print("gemini olmadi, edge-tts'e donuluyor:", e)
     asyncio.run(ses_uret(metin, yol))
     print("ses: edge-tts")
+    KAYNAK.append("e")
 
 
 def sure_olc(yol):
@@ -478,6 +520,13 @@ def video_uret(k, cikis="videolar"):
                         raise
         sureler.append(sure_olc(yol) + PAD)
         dosyalar.append(yol)
+    if len(set(KAYNAK)) > 1:  # karisik ses olmasin: hepsini tek sesle yeniden
+        print("karisik ses, hepsi edge-tts ile yeniden uretiliyor")
+        sureler = []
+        for i, metin in enumerate(parcalar(k)):
+            ses_olustur(metin, dosyalar[i], sadece_edge=True)
+            sureler.append(sure_olc(dosyalar[i]) + PAD)
+    KAYNAK.clear()
     girdiler, filtre = [], ""
     for i, yol in enumerate(dosyalar):
         girdiler += ["-i", yol]
