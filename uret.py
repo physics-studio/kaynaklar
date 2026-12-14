@@ -248,6 +248,135 @@ def kare_ciz(zemin, k, t, pl, sure=15.0):
     return img
 
 
+SIN = os.environ.get("TEMA", "") == "sinematik"
+if SIN:
+    INK = (26, 36, 88)
+    RED = (200, 88, 30)
+    sahne.INK, sahne.RED = INK, RED
+SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
+SERIF_B = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
+SANS = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+CREAM = (238, 230, 216)
+SAYFA = (72, 440, 1008, 1770)  # defter sayfasi kutusu
+
+
+def arka_plan_sin():
+    from PIL import ImageFilter
+    if os.path.exists("arkaplan_masa.png"):
+        img = Image.open("arkaplan_masa.png").convert("RGB")
+        # 9:16 kirp + boyutlandir
+        oran = img.width / img.height
+        if oran > W / H:
+            nw = int(img.height * W / H)
+            img = img.crop(((img.width - nw) // 2, 0, (img.width - nw) // 2 + nw, img.height))
+        else:
+            nh = int(img.width * H / W)
+            img = img.crop((0, 0, img.width, nh))
+        img = img.resize((W, H), Image.LANCZOS)
+    else:  # yedek: duz koyu masa
+        img = Image.new("RGB", (W, H), (30, 30, 34))
+        d = ImageDraw.Draw(img)
+        for i in range(0, H, 6):
+            ton = 4 if (i // 6) % 2 else 0
+            d.line([(0, i), (W, i)], fill=(30 + ton, 30 + ton, 34 + ton), width=3)
+    # vinyet + sicak isik
+    maske = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(maske).ellipse((-200, 200, W + 200, H - 100), fill=255)
+    maske = maske.filter(ImageFilter.GaussianBlur(220))
+    koyu = Image.new("RGB", (W, H), (8, 8, 10))
+    img = Image.composite(img, koyu, maske.point(lambda v: 70 + v * 185 // 255))
+    # sayfa golgesi + sayfa
+    x0, y0, x1, y1 = SAYFA
+    gol = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(gol).rounded_rectangle((x0 + 12, y0 + 24, x1 + 12, y1 + 24), 18, fill=200)
+    gol = gol.filter(ImageFilter.GaussianBlur(26))
+    img = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), img, gol.point(lambda v: v * 190 // 255))
+    sayfa = Image.new("RGB", (x1 - x0, y1 - y0), CREAM)
+    sd = ImageDraw.Draw(sayfa)
+    for yy in range(70, y1 - y0 - 40, 64):
+        sd.line([(28, yy), (x1 - x0 - 28, yy)], fill=(206, 200, 190), width=2)
+    # kenar golgesi (cilt/ortusme hissi)
+    kenar = Image.new("L", sayfa.size, 0)
+    ImageDraw.Draw(kenar).rectangle((0, 0, 70, sayfa.height), fill=60)
+    kenar = kenar.filter(ImageFilter.GaussianBlur(40))
+    sayfa = Image.composite(Image.new("RGB", sayfa.size, (150, 138, 120)), sayfa, kenar)
+    m = Image.new("L", sayfa.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, sayfa.width - 1, sayfa.height - 1), 16, fill=255)
+    img.paste(sayfa, (x0, y0), m)
+    d = ImageDraw.Draw(img)
+    # ust marka
+    f1 = ImageFont.truetype(SANS, 30)
+    x = 96
+    for ch in "P H Y S I C S   S T U D I O":
+        d.text((x, 96), ch, font=f1, fill=(214, 120, 60))
+        x += d.textlength(ch, font=f1) + 2
+    d.line([(96, 150), (330, 150)], fill=(214, 120, 60), width=3)
+    return img
+
+
+def sin_baslik(img, d, k, t, e0):
+    """Ustteki koyu alanda buyuk serif baslik (yazilarak belirir)."""
+    boyut = 96
+    while boyut > 52:
+        f = ImageFont.truetype(SERIF_B, boyut)
+        satirlar = textwrap.wrap(k["baslik"], width=max(8, int(900 / (boyut * 0.62))))
+        if len(satirlar) <= 2 and all(d.textlength(s, font=f) <= 900 for s in satirlar):
+            break
+        boyut -= 4
+    f = ImageFont.truetype(SERIF_B, boyut)
+    toplam = " ".join(satirlar)
+    kalan = len(yazi_orani(toplam, 0.01, e0 * 0.85, t))
+    y = 190
+    for s in satirlar:
+        d.text((96, y), s[:max(0, kalan)], font=f, fill=CREAM)
+        kalan -= len(s) + 1
+        y += int(boyut * 1.2)
+
+
+def kare_ciz_sin(zemin, k, t, pl, sure=15.0):
+    e0, e1, e2, e3 = pl
+    img = zemin.copy()
+    d = ImageDraw.Draw(img)
+    sin_baslik(img, d, k, t, e0)
+    x0, y0, x1, y1 = SAYFA
+    gx, gw = x0 + 36, (x1 - x0) - 72
+    f_s = sigdir(k["soru"], 56, False, 2, 40, gw)
+    y = y0 + 30
+    kalan = len(yazi_orani(k["soru"], e0 * 0.6, e0 + 0.02, t))
+    for s in sar(k["soru"], f_s, gw):
+        d.text((gx, y), s[:max(0, kalan)], font=f_s, fill=RED)
+        kalan -= len(s) + 1
+        y += yuk(f_s)
+    f_c = sigdir(k["sonuc"], 60, True, 3, 42, gw)
+    sonuc_satirlari = sar(k["sonuc"], f_c, gw)
+    sonuc_h = len(sonuc_satirlari) * yuk(f_c) + 24
+    ky = y + 16
+    bos = y1 - 36 - ky - sonuc_h - 24
+    ph = int(min(1000, bos))
+    pw = (gw - 24) // 2
+    panel(img, d, gx, ky, pw, ph, k["id"], "a", k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, e0, e1 - 0.01, sure)
+    panel(img, d, gx + pw + 24, ky, pw, ph, k["id"], "b", k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, e1, e2 - 0.01, sure)
+    sy = ky + ph + 24
+    kalan = len(yazi_orani(k["sonuc"], e2, e3 - 0.01, t))
+    for s in sonuc_satirlari:
+        d.text((gx, sy), s[:max(0, kalan)], font=f_c, fill=RED)
+        kalan -= len(s) + 1
+        sy += yuk(f_c)
+    if t > e3:
+        zig_zag_alt_cizgi(d, gx, x1 - 40, sy + 2, RED, min(1.0, (t - e3) / 0.03))
+    # alt cubuk: konu etiketi + ilerleme + sure
+    fa = ImageFont.truetype(SANS, 30)
+    d.text((96, 1812), "@physics.studio0", font=fa, fill=(200, 192, 180))
+    by = 1876
+    d.line([(96, by), (984, by)], fill=(90, 86, 84), width=5)
+    xx = 96 + (984 - 96) * t
+    d.line([(96, by), (xx, by)], fill=(214, 120, 60), width=5)
+    d.ellipse((xx - 11, by - 11, xx + 11, by + 11), fill=(240, 232, 220))
+    zs = f"{int(t * sure) // 60:02d}:{int(t * sure) % 60:02d} / {int(sure) // 60:02d}:{int(sure) % 60:02d}"
+    d.text((984 - d.textlength(zs, font=fa), 1812), zs, font=fa, fill=(200, 192, 180))
+    return img
+
+
 def parcalar(k):
     return [k["baslik"], k["a"]["say"], k["b"]["say"], k["sonuc"]]
 
@@ -361,7 +490,8 @@ def video_uret(k, cikis="videolar"):
         cum += x
         pl.append(cum / sure)
     n = int(sure * FPS)
-    zemin = arka_plan()
+    zemin = arka_plan_sin() if SIN else arka_plan()
+    ciz = kare_ciz_sin if SIN else kare_ciz
     ek = os.environ.get("VIDEO_EK", "")
     cikti = f"{cikis}/{k['id']}{ek}.mp4"
     ff = subprocess.Popen(
@@ -371,7 +501,7 @@ def video_uret(k, cikis="videolar"):
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", cikti],
         stdin=subprocess.PIPE)
     for i in range(n):
-        ff.stdin.write(kare_ciz(zemin, k, i / (n - 1), pl, sure).tobytes())
+        ff.stdin.write(ciz(zemin, k, i / (n - 1), pl, sure).tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
         sys.exit("ffmpeg hata verdi")

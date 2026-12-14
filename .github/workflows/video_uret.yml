@@ -9,6 +9,9 @@ on:
       konu:
         description: "Belirli konu kimliği (boş bırakırsan sıradaki konular)"
         default: ""
+      tema:
+        description: "Görünüm: sinematik veya defter"
+        default: "sinematik"
       ses:
         description: "Gemini ses adı (boş = Puck)"
         default: ""
@@ -42,11 +45,18 @@ jobs:
           mkdir -p fonts
           curl -fL --retry 3 -o fonts/Caveat.ttf "https://github.com/google/fonts/raw/main/ofl/caveat/Caveat%5Bwght%5D.ttf" || echo "Caveat indirilemedi, yedek font kullanılacak"
 
+      - name: Masa arka planı (Gemini, bir kez)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ ! -f arkaplan_masa.png ]; then python masa_uret.py || echo "Masa görseli üretilemedi, düz arka plan kullanılacak"; fi
+
       - name: Video üret
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_SES: ${{ inputs.ses }}
-          VIDEO_EK: ${{ inputs.ses && format('_{0}', inputs.ses) || '' }}
+          TEMA: ${{ inputs.tema }}
+          VIDEO_EK: ${{ format('{0}{1}', inputs.tema == 'sinematik' && '_sin' || '', inputs.ses && format('_{0}', inputs.ses) || '') }}
         run: |
           if [ -n "${{ inputs.konu }}" ]; then
             python uret.py --konu "${{ inputs.konu }}"
@@ -66,7 +76,7 @@ jobs:
         run: |
           git config user.name "video-fabrikasi"
           git config user.email "video-fabrikasi@users.noreply.github.com"
-          git add videolar
+          git add videolar arkaplan_masa.png 2>/dev/null || git add videolar
           git diff --cached --quiet && echo "Yeni video yok" && exit 0
           git commit -m "Yeni videolar üretildi"
           git pull --rebase origin main
