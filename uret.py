@@ -482,11 +482,32 @@ async def ses_uret(metin, yol, ses="tr-TR-AhmetNeural"):
     await edge_tts.Communicate(metin, ses, rate="+15%").save(yol)
 
 
+def piper_ses(metin, yol):
+    """Piper (ucretsiz, internetsiz calisan Turkce TTS). Model: piper_modeller/<ad>.onnx"""
+    ad = os.environ.get("PIPER_SES") or "tr_TR-fettah-medium"
+    model = f"piper_modeller/{ad}.onnx"
+    if not os.path.exists(model):
+        raise RuntimeError("piper modeli yok: " + model)
+    wav = yol + ".wav"
+    subprocess.run(["piper", "--model", model, "--output_file", wav], input=metin.encode(), check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", "atempo=1.08",
+                    "-ar", "24000", "-ac", "1", yol], check=True)
+
+
 KAYNAK = []
 
 
 def ses_olustur(metin, yol, sadece_edge=False):
-    if not sadece_edge and os.environ.get("GEMINI_API_KEY", "").strip():
+    motor = os.environ.get("SES_MOTORU", "")
+    if not sadece_edge and motor == "piper":
+        try:
+            piper_ses(metin, yol)
+            print("ses: piper")
+            KAYNAK.append("p")
+            return
+        except Exception as e:
+            print("piper olmadi, edge-tts'e donuluyor:", e)
+    elif not sadece_edge and motor != "edge" and os.environ.get("GEMINI_API_KEY", "").strip():
         try:
             gemini_ses(metin, yol)
             print("ses: gemini")

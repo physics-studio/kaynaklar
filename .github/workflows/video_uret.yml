@@ -11,7 +11,13 @@ on:
         default: ""
       tema:
         description: "Görünüm: sinematik veya defter"
-        default: "sinematik"
+        default: "defter"
+      motor:
+        description: "Ses motoru: edge, piper veya gemini"
+        default: "edge"
+      piper_ses:
+        description: "Piper Türkçe ses: tr_TR-fettah-medium, tr_TR-fahrettin-medium, tr_TR-dfki-medium"
+        default: "tr_TR-fettah-medium"
       ses:
         description: "Gemini ses adı (boş = Puck)"
         default: ""
@@ -40,6 +46,17 @@ jobs:
           sudo apt-get update -y && sudo apt-get install -y ffmpeg fonts-dejavu-core
           pip install edge-tts pillow
 
+      - name: Piper ses motoru (yalnız motor=piper ise)
+        if: ${{ inputs.motor == 'piper' }}
+        run: |
+          pip install piper-tts
+          mkdir -p piper_modeller
+          AD="${{ inputs.piper_ses }}"
+          KISA=$(echo "$AD" | cut -d- -f2)
+          BASE="https://huggingface.co/rhasspy/piper-voices/resolve/main/tr/tr_TR/$KISA/medium"
+          curl -fL --retry 3 -o "piper_modeller/$AD.onnx" "$BASE/$AD.onnx"
+          curl -fL --retry 3 -o "piper_modeller/$AD.onnx.json" "$BASE/$AD.onnx.json"
+
       - name: El yazısı fontunu indir (olmazsa yedek font kullanılır)
         run: |
           mkdir -p fonts
@@ -56,7 +73,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_SES: ${{ inputs.ses }}
           TEMA: ${{ inputs.tema }}
-          VIDEO_EK: ${{ format('{0}{1}', inputs.tema == 'sinematik' && '_sin' || '', inputs.ses && format('_{0}', inputs.ses) || '') }}
+          SES_MOTORU: ${{ inputs.motor }}
+          PIPER_SES: ${{ inputs.piper_ses }}
+          VIDEO_EK: ${{ format('{0}{1}{2}', inputs.tema == 'sinematik' && '_sin' || '', inputs.motor == 'piper' && format('_{0}', inputs.piper_ses) || '', inputs.ses && format('_{0}', inputs.ses) || '') }}
         run: |
           if [ -n "${{ inputs.konu }}" ]; then
             python uret.py --konu "${{ inputs.konu }}"
