@@ -1,0 +1,4 @@
+OK    cairo: pycairo 1.29.2
+OK    pymunk: pymunk 7.4.0, 2 sn sonra y=23.9
+OK    matplotlib: matplotlib 3.11.2
+OK    manim: manim cikti: paket_test/cikti/manim/videos/manim_sahne/480p15/Deneme.mp4, paket_test/cikti/manim/videos/manim_sahne/480p15/partial_movie_files/Deneme/ec8e260b289ae6db86dd144cbff9c2e70a784218e23f70b4e99bcb75bac0bdd6.mp4, paket_test/cikti/manim/videos/manim_sahne/480p15/partial_movie_files/Deneme/4381006811e16d8046a1aae5d6663297291507e18eab27ba8d18fc7456760ff3.mp4, paket_test/cikti/manim/videos/manim_sahne/480p15/partial_movie_files/Deneme/014a4d4c340ce05d5211cc51eb825597190542e86c59a747b9e40e3a52b9a6a0.mp4, paket_test/cikti/manim/videos/manim_sahne/480p15/partial_movie_files/Deneme/49e71af1d876e1b7360541570b923562a3d206ed4edee393ec34584da9b95588.mp4
