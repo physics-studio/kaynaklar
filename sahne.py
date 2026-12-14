@@ -243,6 +243,41 @@ def sahne_ampul(d, W, H, v, lt, f):
         yazi(d, (W * 0.5, H * 0.1), "parlak", f, col)
 
 
+def kus(d, cx, cy, u, col):
+    """Kus: (cx, cy) ayaklarin tel ustundeki noktasi; u olcek."""
+    d.line([(cx - 0.35 * u, cy), (cx - 0.3 * u, cy - 0.7 * u)], fill=(120, 80, 40), width=max(2, int(0.1 * u)))
+    d.line([(cx + 0.35 * u, cy), (cx + 0.3 * u, cy - 0.7 * u)], fill=(120, 80, 40), width=max(2, int(0.1 * u)))
+    d.ellipse((cx - 1.1 * u, cy - 2.3 * u, cx + 0.9 * u, cy - 0.5 * u), fill=col)
+    d.polygon([(cx - 0.9 * u, cy - 1.5 * u), (cx - 2.2 * u, cy - 1.1 * u), (cx - 1.0 * u, cy - 0.9 * u)], fill=col)
+    d.ellipse((cx + 0.4 * u, cy - 2.9 * u, cx + 1.4 * u, cy - 1.9 * u), fill=col)
+    d.polygon([(cx + 1.35 * u, cy - 2.55 * u), (cx + 1.95 * u, cy - 2.4 * u), (cx + 1.35 * u, cy - 2.25 * u)], fill=(240, 170, 40))
+    d.ellipse((cx + 0.95 * u, cy - 2.65 * u, cx + 1.1 * u, cy - 2.5 * u), fill=(20, 20, 30))
+
+
+def simsek(d, x, y0, y1, col, w):
+    n = 5
+    pts = [(x + (14 if i % 2 else -14) * (w / 8.0), y0 + (y1 - y0) * i / n) for i in range(n + 1)]
+    d.line(pts, fill=col, width=int(w), joint="curve")
+
+
+def sahne_kuslar(d, W, H, v, lt, f):
+    col = renk(v)
+    u = W * 0.07
+    nab = 0.06 * u * math.sin(lt * 6)
+    if v == "a":  # tek tel
+        ty = H * 0.56
+        d.line([(W * 0.03, ty), (W * 0.97, ty)], fill=GRAY, width=10)
+        kus(d, W * 0.5, ty + nab, u * 1.2, (90, 120, 170))
+        yazi(d, (W * 0.5, H * 0.1), "çarpmaz", f, col)
+    else:  # iki tel
+        t1, t2 = H * 0.36, H * 0.74
+        d.line([(W * 0.03, t1), (W * 0.97, t1)], fill=GRAY, width=10)
+        d.line([(W * 0.03, t2), (W * 0.97, t2)], fill=GRAY, width=10)
+        kus(d, W * 0.42, t1 + nab, u * 1.0, (90, 120, 170))
+        simsek(d, W * 0.42, t1 + 4, t2 - 4, col, 10 + 3 * abs(math.sin(lt * 14)))
+        yazi(d, (W * 0.5, H * 0.1), "çarpar", f, col)
+
+
 SAHNELER = {
     "salincak": sahne_salincak,
     "kapi": sahne_kapi,
@@ -251,6 +286,7 @@ SAHNELER = {
     "ses_suda": sahne_ses_suda,
     "rampa": sahne_rampa,
     "ampul": sahne_ampul,
+    "kuslar": sahne_kuslar,
 }
 
 

@@ -208,5 +208,35 @@
   "sonuc": "Paralelde her ampul tam gerilim alır. Biri patlasa diğeri yanar.",
   "konu": "Elektrik Devreleri / Seri - Paralel",
   "etiket": "elektrik"
+ },
+ {
+  "id": "kuslar",
+  "emoji": "🐦",
+  "baslik": "Kuşlar telde neden çarpılmaz?",
+  "soru": "Sence yüksek gerilim hattındaki kuşa ne olur?",
+  "yanlis": "tele konan kuş mutlaka çarpılır",
+  "a": {
+   "etiket": "Tek tel",
+   "satirlar": [
+    "Ayaklar arası: ≈ 0 V",
+    "Vücuttan akım: yok"
+   ],
+   "bar": 0.05,
+   "say": "Kuş tek bir tele konarsa iki ayağı da aynı gerilimdedir. Ayaklar arasında gerilim farkı yaklaşık sıfırdır, vücuttan akım geçmez.",
+   "ozet": "Tek tel: iki ayak aynı telde, ayaklar arası gerilim ≈ 0 V → akım geçmez"
+  },
+  "b": {
+   "etiket": "İki tel",
+   "satirlar": [
+    "Teller arası: çok yüksek",
+    "Vücuttan akım: büyük"
+   ],
+   "bar": 1.0,
+   "say": "İki farklı tele aynı anda dokunursa, teller arasında büyük bir gerilim farkı vardır ve vücuttan akım geçer.",
+   "ozet": "İki tel: iki farklı tele dokunursa arada büyük gerilim var → akım geçer"
+  },
+  "sonuc": "Akımı sürükleyen gerilim farkıdır. Aynı teldeki kuşun ayakları arasında fark yoktur.",
+  "konu": "Elektrik Potansiyeli / Potansiyel Fark",
+  "etiket": "elektrik"
  }
 ]

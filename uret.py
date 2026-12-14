@@ -425,6 +425,67 @@ def kare_ciz_sin(zemin, k, t, pl, sure=15.0):
     return img
 
 
+NEWTON = os.environ.get("TEMA", "") == "newton"
+
+
+def kare_ciz_newton(zemin, k, t, pl, sure, agiz):
+    """Defter + sag altta konusan Newton karikaturu."""
+    import newton
+    e0, e1, e2, e3 = pl
+    img = zemin.copy()
+    d = ImageDraw.Draw(img)
+    f_b = sigdir(k["baslik"], 86, True, 2, 56)
+    y = 150
+    toplam = " ".join(sar(k["baslik"], f_b, 800))
+    kalan = len(yazi_orani(toplam, 0.01, e0 * 0.85, t))
+    for s in sar(k["baslik"], f_b, 800):
+        d.text((190, y), s[:max(0, kalan)], font=f_b, fill=INK)
+        kalan -= len(s) + 1
+        y += yuk(f_b)
+    f_s = sigdir(k["soru"], 52, False, 2, 38)
+    y += 6
+    kalan = len(yazi_orani(k["soru"], e0 * 0.6, e0 + 0.02, t))
+    for s in sar(k["soru"], f_s, 800):
+        d.text((190, y), s[:max(0, kalan)], font=f_s, fill=RED)
+        kalan -= len(s) + 1
+        y += yuk(f_s)
+    ky = y + 20
+    ph = int(min(900, 1385 - ky))
+    pw = 395
+    panel(img, d, 180, ky, pw, ph, k["id"], "a", k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, e0, e1 - 0.01, sure)
+    panel(img, d, 180 + pw + 30, ky, pw, ph, k["id"], "b", k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, e1, e2 - 0.01, sure)
+    f_c = sigdir(k["sonuc"], 50, True, 6, 32, 430)
+    sy = ky + ph + 40
+    kalan = len(yazi_orani(k["sonuc"], e2, e3 - 0.01, t))
+    for s in sar(k["sonuc"], f_c, 430):
+        d.text((190, sy), s[:max(0, kalan)], font=f_c, fill=RED)
+        kalan -= len(s) + 1
+        sy += yuk(f_c)
+    newton.newton_koy(img, 640, 1395, agiz, t, 0.98, giris=min(1.0, t / 0.04))
+    return img
+
+
+def ses_enerji(mp3, n):
+    """Ses dosyasindan kare basina 0..1 agiz acikligi."""
+    import array, math
+    ham = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-f", "s16le", "-ac", "1", "-ar", "24000", "-"],
+                         capture_output=True).stdout
+    a = array.array("h")
+    a.frombytes(ham[: len(ham) // 2 * 2])
+    spk = 24000 // FPS
+    rms = []
+    for i in range(n):
+        blok = a[i * spk:(i + 1) * spk]
+        rms.append(math.sqrt(sum(x * x for x in blok) / len(blok)) if len(blok) else 0.0)
+    ref = sorted(rms)[int(0.9 * (len(rms) - 1))] or 1.0
+    ham_e = [min(1.0, r / ref) for r in rms]
+    out = []
+    for i in range(n):
+        w = ham_e[max(0, i - 1):i + 2]
+        out.append(sum(w) / len(w))
+    return out
+
+
 def parcalar(k):
     return [k["baslik"], k["a"]["say"], k["b"]["say"], k["sonuc"]]
 
@@ -581,6 +642,12 @@ def video_uret(k, cikis="videolar"):
     n = int(sure * FPS)
     zemin = arka_plan_sin() if SIN else arka_plan()
     ciz = kare_ciz_sin if SIN else kare_ciz
+    env = None
+    if NEWTON:
+        env = ses_enerji(mp3, n)
+        if os.environ.get("SESSIZ") == "1":
+            import math as _m
+            env = [abs(_m.sin(i * 0.5)) for i in range(n)]
     ek = os.environ.get("VIDEO_EK", "")
     cikti = f"{cikis}/{k['id']}{ek}.mp4"
     ff = subprocess.Popen(
@@ -590,7 +657,7 @@ def video_uret(k, cikis="videolar"):
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", cikti],
         stdin=subprocess.PIPE)
     for i in range(n):
-        kare = ciz(zemin, k, i / (n - 1), pl, sure)
+        kare = kare_ciz_newton(zemin, k, i / (n - 1), pl, sure, env[i]) if NEWTON else ciz(zemin, k, i / (n - 1), pl, sure)
         if SIN:  # yavas kamera yakinlasmasi
             z = 1 + 0.04 * i / (n - 1)
             cw, ch = W / z, H / z
