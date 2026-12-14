@@ -112,7 +112,7 @@ def sahne_diz(d, W, H, v, lt, f):
     lt = lt % 4.2
     gy = H * 0.86
     d.line([(W * 0.05, gy), (W * 0.95, gy)], fill=GRAY, width=int(W * 0.015))
-    u = H * 0.085
+    u = H * 0.105
     cx = W * 0.40
     dusme = 0.9
     if lt < dusme:
@@ -148,9 +148,8 @@ def sahne_ses_suda(d, W, H, v, lt, f):
     # hoparlor
     d.rectangle((sx - W * 0.05, sy_ - H * 0.05, sx, sy_ + H * 0.05), fill=GRAY)
     d.polygon([(sx, sy_ - H * 0.05), (sx + W * 0.07, sy_ - H * 0.1), (sx + W * 0.07, sy_ + H * 0.1), (sx, sy_ + H * 0.05)], fill=GRAY)
-    n = 14
-    aralik = 0.22 if v == "a" else 0.05
-    for k in range(n):
+    aralik = 0.30 if v == "a" else 0.07
+    for k in range(int(lt / aralik) + 1):
         tk = k * aralik
         if lt < tk:
             continue
@@ -263,6 +262,6 @@ def sahne_ciz(konu_id, v, w, h, lt, font_fn, S=2):
         d.line([(gx, 0), (gx, h * S)], fill=(230, 235, 244), width=1)
     for gy in range(0, h * S, 40 * S):
         d.line([(0, gy), (w * S, gy)], fill=(230, 235, 244), width=1)
-    f = font_fn(int(0.105 * w * S / 1.25), True)
+    f = font_fn(int(0.125 * w * S / 1.25), True)
     SAHNELER[konu_id](d, w * S, h * S, v, lt, f)
     return img.resize((w, h), Image.LANCZOS)
