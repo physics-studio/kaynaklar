@@ -9,6 +9,9 @@ on:
       konu:
         description: "Belirli konu kimliği (boş bırakırsan sıradaki konular)"
         default: ""
+      ses:
+        description: "Gemini ses adı (boş = Puck)"
+        default: ""
       yeniden:
         description: "Var olan videoları da yeniden üret (true/false)"
         default: "false"
@@ -42,6 +45,8 @@ jobs:
       - name: Video üret
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_SES: ${{ inputs.ses }}
+          VIDEO_EK: ${{ inputs.ses && format('_{0}', inputs.ses) || '' }}
         run: |
           if [ -n "${{ inputs.konu }}" ]; then
             python uret.py --konu "${{ inputs.konu }}"

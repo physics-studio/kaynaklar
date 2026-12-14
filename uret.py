@@ -258,7 +258,7 @@ def gemini_ses(metin, yol):
     anahtar = os.environ.get("GEMINI_API_KEY", "").strip()
     if not anahtar:
         raise RuntimeError("GEMINI_API_KEY yok")
-    ses = os.environ.get("GEMINI_SES", "Puck")
+    ses = (os.environ.get("GEMINI_SES") or "Puck")
     model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash-preview-tts")
     istem = ("Genç, samimi ve enerjik bir Türk fizik öğretmeni gibi, doğal bir konuşma "
              "tonuyla, robotik olmadan oku: " + metin)
@@ -362,7 +362,8 @@ def video_uret(k, cikis="videolar"):
         pl.append(cum / sure)
     n = int(sure * FPS)
     zemin = arka_plan()
-    cikti = f"{cikis}/{k['id']}.mp4"
+    ek = os.environ.get("VIDEO_EK", "")
+    cikti = f"{cikis}/{k['id']}{ek}.mp4"
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
          "-r", str(FPS), "-i", "-", "-i", mp3, "-t", f"{sure:.2f}",
@@ -374,7 +375,7 @@ def video_uret(k, cikis="videolar"):
     ff.stdin.close()
     if ff.wait() != 0:
         sys.exit("ffmpeg hata verdi")
-    with open(f"{cikis}/{k['id']}.txt", "w", encoding="utf-8") as f:
+    with open(f"{cikis}/{k['id']}{ek}.txt", "w", encoding="utf-8") as f:
         f.write(aciklama(k))
     print("uretildi:", cikti, f"({sure:.1f} sn)")
     return cikti
