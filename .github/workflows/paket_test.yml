@@ -1,0 +1,33 @@
+name: Çizim paketleri testi
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Sistem paketleri
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg libcairo2-dev libpango1.0-dev pkg-config python3-dev
+      - name: Python paketleri
+        run: pip install pycairo pymunk matplotlib numpy manim
+      - name: Dene
+        run: python paket_test/dene.py
+      - name: Kaydet
+        run: |
+          git config user.name "video-fabrikasi"
+          git config user.email "video-fabrikasi@users.noreply.github.com"
+          git add -f paket_test/cikti
+          git diff --cached --quiet && exit 0
+          git commit -m "Çizim paketleri test çıktısı"
+          git pull --rebase origin main
+          git push
