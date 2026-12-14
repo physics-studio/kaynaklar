@@ -257,7 +257,7 @@ SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
 SERIF_B = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 SANS = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 CREAM = (238, 230, 216)
-SAYFA = (72, 440, 1008, 1770)  # defter sayfasi kutusu
+SAYFA = (44, 410, 1036, 1790)  # defter sayfasi kutusu
 
 
 def masa_aksesuar(img):
@@ -267,7 +267,7 @@ def masa_aksesuar(img):
     kat = Image.new("RGBA", (W * S, 520 * S), (0, 0, 0, 0))
     gol = Image.new("L", kat.size, 0)
     d, g = ImageDraw.Draw(kat), ImageDraw.Draw(gol)
-    cx, cy, r = 900 * S, 200 * S, 100 * S
+    cx, cy, r = 920 * S, 190 * S, 92 * S
     g.ellipse((cx - r + 14 * S, cy - r + 22 * S, cx + r + 14 * S, cy + r + 22 * S), fill=210)
     g.rounded_rectangle((cx + r - 10 * S, cy - 40 * S, cx + r + 70 * S, cy + 40 * S), 30 * S, fill=210)
     d.rounded_rectangle((cx + r - 14 * S, cy - 42 * S, cx + r + 62 * S, cy + 42 * S), 30 * S, outline=(26, 40, 90), width=18 * S)
@@ -345,25 +345,38 @@ def arka_plan_sin():
 
 def sin_baslik(img, d, k, t, e0):
     """Ustteki koyu alanda buyuk serif baslik (yazilarak belirir)."""
-    boyut = 96
+    boyut = 84
     while boyut > 52:
         f = ImageFont.truetype(SERIF_B, boyut)
-        satirlar = textwrap.wrap(k["baslik"], width=max(8, int(760 / (boyut * 0.62))))
-        if len(satirlar) <= 2 and all(d.textlength(s, font=f) <= 780 for s in satirlar):
+        satirlar = textwrap.wrap(k["baslik"], width=max(8, int(700 / (boyut * 0.62))))
+        if len(satirlar) <= 2 and all(d.textlength(s, font=f) <= 710 for s in satirlar):
             break
         boyut -= 4
     f = ImageFont.truetype(SERIF_B, boyut)
     toplam = " ".join(satirlar)
     kalan = len(yazi_orani(toplam, 0.01, e0 * 0.85, t))
-    y = 190
+    y = 180
     for s in satirlar:
         d.text((96, y), s[:max(0, kalan)], font=f, fill=CREAM)
         kalan -= len(s) + 1
         y += int(boyut * 1.2)
 
 
+def kalem_ciz(d, x, y):
+    """Dolma kalem ucu (x, y) noktasinda; yazarken metni takip eder."""
+    import math
+    a = math.radians(-20)
+    ux, uy = math.cos(a), math.sin(a)
+    def nk(u): return (x + ux * u, y + uy * u)
+    d.line([nk(0), nk(26)], fill=(120, 100, 60), width=7)
+    d.line([nk(26), nk(190)], fill=(20, 20, 24), width=20)
+    d.line([nk(70), nk(82)], fill=(214, 120, 60), width=21)
+    d.line([nk(190), nk(205)], fill=(190, 150, 90), width=22)
+
+
 def kare_ciz_sin(zemin, k, t, pl, sure=15.0):
     e0, e1, e2, e3 = pl
+    kalem = None
     img = zemin.copy()
     d = ImageDraw.Draw(img)
     sin_baslik(img, d, k, t, e0)
@@ -374,6 +387,8 @@ def kare_ciz_sin(zemin, k, t, pl, sure=15.0):
     kalan = len(yazi_orani(k["soru"], e0 * 0.6, e0 + 0.02, t))
     for s in sar(k["soru"], f_s, gw):
         d.text((gx, y), s[:max(0, kalan)], font=f_s, fill=RED)
+        if 0 < kalan < len(s):
+            kalem = (gx + d.textlength(s[:kalan], font=f_s) + 4, y + yuk(f_s) * 0.75)
         kalan -= len(s) + 1
         y += yuk(f_s)
     f_c = sigdir(k["sonuc"], 60, True, 3, 42, gw)
@@ -389,10 +404,14 @@ def kare_ciz_sin(zemin, k, t, pl, sure=15.0):
     kalan = len(yazi_orani(k["sonuc"], e2, e3 - 0.01, t))
     for s in sonuc_satirlari:
         d.text((gx, sy), s[:max(0, kalan)], font=f_c, fill=RED)
+        if 0 < kalan < len(s):
+            kalem = (gx + d.textlength(s[:kalan], font=f_c) + 4, sy + yuk(f_c) * 0.75)
         kalan -= len(s) + 1
         sy += yuk(f_c)
     if t > e3:
         zig_zag_alt_cizgi(d, gx, x1 - 40, sy + 2, RED, min(1.0, (t - e3) / 0.03))
+    if kalem:
+        kalem_ciz(d, *kalem)
     # alt cubuk: konu etiketi + ilerleme + sure
     fa = ImageFont.truetype(SANS, 30)
     d.text((96, 1812), "@physics.studio0", font=fa, fill=(200, 192, 180))
@@ -550,7 +569,12 @@ def video_uret(k, cikis="videolar"):
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", cikti],
         stdin=subprocess.PIPE)
     for i in range(n):
-        ff.stdin.write(ciz(zemin, k, i / (n - 1), pl, sure).tobytes())
+        kare = ciz(zemin, k, i / (n - 1), pl, sure)
+        if SIN:  # yavas kamera yakinlasmasi
+            z = 1 + 0.04 * i / (n - 1)
+            cw, ch = W / z, H / z
+            kare = kare.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+        ff.stdin.write(kare.tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
         sys.exit("ffmpeg hata verdi")
