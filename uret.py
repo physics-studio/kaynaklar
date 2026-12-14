@@ -252,9 +252,61 @@ def parcalar(k):
     return [k["baslik"], k["a"]["say"], k["b"]["say"], k["sonuc"]]
 
 
+def gemini_ses(metin, yol):
+    """Gemini TTS (GEMINI_API_KEY ortam degiskeni). Basarisizsa istisna firlatir."""
+    import base64, json, time, urllib.request, urllib.error, wave
+    anahtar = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not anahtar:
+        raise RuntimeError("GEMINI_API_KEY yok")
+    ses = os.environ.get("GEMINI_SES", "Puck")
+    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash-preview-tts")
+    istem = ("Genç, samimi ve enerjik bir Türk fizik öğretmeni gibi, doğal bir konuşma "
+             "tonuyla, robotik olmadan oku: " + metin)
+    govde = json.dumps({
+        "contents": [{"parts": [{"text": istem}]}],
+        "generationConfig": {
+            "responseModalities": ["AUDIO"],
+            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ses}}}}}).encode()
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    son = None
+    for deneme in range(4):
+        try:
+            r = urllib.request.Request(url, data=govde, headers={
+                "Content-Type": "application/json", "x-goog-api-key": anahtar})
+            with urllib.request.urlopen(r, timeout=120) as f:
+                veri = json.load(f)
+            b64 = veri["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]
+            pcm = base64.b64decode(b64)
+            wav = yol + ".wav"
+            with wave.open(wav, "wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", "atempo=1.12",
+                            "-ar", "24000", "-ac", "1", yol], check=True)
+            return
+        except urllib.error.HTTPError as e:
+            son = f"HTTP {e.code}"
+            time.sleep(25 if e.code == 429 else 4)
+        except Exception as e:
+            son = type(e).__name__
+            time.sleep(4)
+    raise RuntimeError("Gemini ses basarisiz: " + str(son))
+
+
 async def ses_uret(metin, yol, ses="tr-TR-AhmetNeural"):
     import edge_tts
     await edge_tts.Communicate(metin, ses, rate="+15%").save(yol)
+
+
+def ses_olustur(metin, yol):
+    if os.environ.get("GEMINI_API_KEY", "").strip():
+        try:
+            gemini_ses(metin, yol)
+            print("ses: gemini")
+            return
+        except Exception as e:
+            print("gemini olmadi, edge-tts'e donuluyor:", e)
+    asyncio.run(ses_uret(metin, yol))
+    print("ses: edge-tts")
 
 
 def sure_olc(yol):
@@ -289,7 +341,7 @@ def video_uret(k, cikis="videolar"):
         else:
             for deneme in range(3):
                 try:
-                    asyncio.run(ses_uret(metin, yol))
+                    ses_olustur(metin, yol)
                     break
                 except Exception as e:
                     print("ses hatasi, tekrar:", e)

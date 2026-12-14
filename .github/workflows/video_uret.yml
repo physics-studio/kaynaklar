@@ -40,6 +40,8 @@ jobs:
           curl -fL --retry 3 -o fonts/Caveat.ttf "https://github.com/google/fonts/raw/main/ofl/caveat/Caveat%5Bwght%5D.ttf" || echo "Caveat indirilemedi, yedek font kullanılacak"
 
       - name: Video üret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ -n "${{ inputs.konu }}" ]; then
             python uret.py --konu "${{ inputs.konu }}"
