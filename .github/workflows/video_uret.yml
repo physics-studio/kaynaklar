@@ -9,6 +9,9 @@ on:
       konu:
         description: "Belirli konu kimliği (boş bırakırsan sıradaki konular)"
         default: ""
+      yeniden:
+        description: "Var olan videoları da yeniden üret (true/false)"
+        default: "false"
   # Günlük otomatik üretim şimdilik kapalı. Videoları beğenince açılacak:
   # schedule:
   #   - cron: "0 6 * * *"
@@ -41,7 +44,8 @@ jobs:
           if [ -n "${{ inputs.konu }}" ]; then
             python uret.py --konu "${{ inputs.konu }}"
           else
-            python uret.py --adet "${{ inputs.adet || 1 }}"
+            if [ "${{ inputs.yeniden }}" = "true" ]; then EK="--yeniden"; else EK=""; fi
+            python uret.py --adet "${{ inputs.adet || 1 }}" $EK
           fi
 
       - name: Özet

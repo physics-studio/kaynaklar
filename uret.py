@@ -18,6 +18,8 @@ import textwrap
 
 from PIL import Image, ImageDraw, ImageFont
 
+import sahne
+
 W, H = 1080, 1920
 FPS = 20
 INK = (33, 52, 160)
@@ -162,7 +164,43 @@ def kart(d, x, y, w, h, etiket, satirlar, bar, renk, t, a, b):
         d.rounded_rectangle((bx, by, bx + max(bh, bw * dolu), by + bh), 17, fill=renk)
 
 
-def kare_ciz(zemin, k, t, pl):
+def panel(img, d, x, y, pw, ph, kid, v, etiket, satirlar, bar, renk_, t, a, b, sure):
+    """Hareketli sahne + altinda etiket, sayilar ve bar."""
+    if t < a:
+        return
+    d.rounded_rectangle((x + 8, y + 8, x + pw + 8, y + ph + 8), 30, fill=(60, 60, 66))
+    d.rounded_rectangle((x, y, x + pw, y + ph), 30, fill=(36, 38, 44))
+    d.rounded_rectangle((x + 12, y + 12, x + pw - 12, y + ph - 12), 20, fill=(252, 252, 250))
+    tb = 46
+    f_e = font(tb)
+    while f_e.getlength(etiket) > pw - 50 and tb > 22:
+        tb -= 2
+        f_e = font(tb)
+    lb = 38
+    f_l = font(lb, False)
+    while max(f_l.getlength(s) for s in satirlar) > pw - 50 and lb > 20:
+        lb -= 2
+        f_l = font(lb, False)
+    metin_h = yuk(f_e) + len(satirlar) * (yuk(f_l) + 2) + 30 + 34
+    sh = max(180, ph - 24 - metin_h)
+    lt = (t - a) * sure
+    sc = sahne.sahne_ciz(kid, v, pw - 24, sh, max(0.0, lt), font)
+    img.paste(sc, (x + 12, y + 12))
+    ara = (b - a) / (len(satirlar) + 2)
+    yy = y + 12 + sh + 6
+    d.text((x + 26, yy), yazi_orani(etiket, a, a + ara, t), font=f_e, fill=renk_)
+    yy += yuk(f_e)
+    for i, s in enumerate(satirlar):
+        d.text((x + 26, yy), yazi_orani(s, a + ara * (i + 1), a + ara * (i + 2), t), font=f_l, fill=INK)
+        yy += yuk(f_l) + 2
+    bx, by, bw, bh = x + 26, y + ph - 44, pw - 52, 24
+    d.rounded_rectangle((bx, by, bx + bw, by + bh), 12, fill=(224, 228, 238))
+    dolu = max(0.0, min(1.0, (t - (b - 2 * ara)) / (2 * ara))) * bar
+    if dolu > 0:
+        d.rounded_rectangle((bx, by, bx + max(bh, bw * dolu), by + bh), 12, fill=renk_)
+
+
+def kare_ciz(zemin, k, t, pl, sure=15.0):
     """pl = [e0, e1, e2, e3]: konusma parcalarinin bitis oranlari."""
     e0, e1, e2, e3 = pl
     img = zemin.copy()
@@ -187,11 +225,19 @@ def kare_ciz(zemin, k, t, pl):
     sonuc_satirlari = sar(k["sonuc"], f_c, 800)
     sonuc_h = len(sonuc_satirlari) * yuk(f_c) + 30
     ky = y + 24
-    bos = 1700 - ky - sonuc_h - 40
-    kh = int(max(250, min(440, (bos - 40) / 2)))
-    kart(d, 190, ky, 790, kh, k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, e0, e1 - 0.01)
-    kart(d, 190, ky + kh + 40, 790, kh, k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, e1, e2 - 0.01)
-    sy = ky + 2 * kh + 80
+    bos = 1700 - ky - sonuc_h - 30
+    if k["id"] in sahne.SAHNELER:
+        ph = int(min(1000, bos))
+        pw = 395
+        panel(img, d, 180, ky, pw, ph, k["id"], "a", k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, e0, e1 - 0.01, sure)
+        panel(img, d, 180 + pw + 30, ky, pw, ph, k["id"], "b", k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, e1, e2 - 0.01, sure)
+        kh = ph
+        sy = ky + ph + 40
+    else:
+        kh = int(max(250, min(440, (bos - 40) / 2)))
+        kart(d, 190, ky, 790, kh, k["a"]["etiket"], k["a"]["satirlar"], k["a"]["bar"], RED, t, e0, e1 - 0.01)
+        kart(d, 190, ky + kh + 40, 790, kh, k["b"]["etiket"], k["b"]["satirlar"], k["b"]["bar"], INK, t, e1, e2 - 0.01)
+        sy = ky + 2 * kh + 80
     kalan = len(yazi_orani(k["sonuc"], e2, e3 - 0.01, t))
     for s in sonuc_satirlari:
         d.text((190, sy), s[:max(0, kalan)], font=f_c, fill=RED)
@@ -272,7 +318,7 @@ def video_uret(k, cikis="videolar"):
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", cikti],
         stdin=subprocess.PIPE)
     for i in range(n):
-        ff.stdin.write(kare_ciz(zemin, k, i / (n - 1), pl).tobytes())
+        ff.stdin.write(kare_ciz(zemin, k, i / (n - 1), pl, sure).tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
         sys.exit("ffmpeg hata verdi")
@@ -286,13 +332,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--adet", type=int, default=1)
     ap.add_argument("--konu", default="")
+    ap.add_argument("--yeniden", action="store_true", help="var olan videolari da yeniden uret")
     a = ap.parse_args()
     with open("konular.json", encoding="utf-8") as f:
         konular = json.load(f)
     if a.konu:
         secilen = [k for k in konular if k["id"] == a.konu]
     else:
-        secilen = [k for k in konular if not os.path.exists(f"videolar/{k['id']}.mp4")][: a.adet]
+        secilen = [k for k in konular if a.yeniden or not os.path.exists(f"videolar/{k['id']}.mp4")][: a.adet]
     if not secilen:
         print("Uretilecek konu kalmadi: konular.json'a yeni konu ekle.")
         return
