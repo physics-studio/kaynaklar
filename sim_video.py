@@ -294,20 +294,29 @@ def kareler_icin(durum, video_sure_gercek):
     return ts
 
 
-def metin_blok(img, d, baslik, alt, renk_b=TXT):
-    f_b = font(F_SERIFB, 76)
-    f_a = font(F_SANS, 40)
-    w = d.textlength(baslik, font=f_b)
-    if w > 960:
-        f_b = font(F_SERIFB, int(76 * 960 / w))
+_son_b = [None, 0.0]
+
+
+def karis(c, f):
+    return tuple(int(BG[i] + (c[i] - BG[i]) * f) for i in range(3))
+
+
+def metin_blok(img, d, baslik, alt, tv=0.0):
+    if _son_b[0] != baslik:
+        _son_b[0], _son_b[1] = baslik, tv
+    f = max(0.0, min(1.0, (tv - _son_b[1]) / 0.28))
+    f_b = font(F_SERIF, 70)
     bw = d.textlength(baslik, font=f_b)
-    d.text(((W - bw) / 2, 235), baslik, font=f_b, fill=renk_b)
-    f_a = font(F_SANS, 40)
+    if bw > 960:
+        f_b = font(F_SERIF, int(70 * 960 / bw))
+        bw = d.textlength(baslik, font=f_b)
+    d.text(((W - bw) / 2, 262), baslik, font=f_b, fill=karis(TXT, f))
+    f_a = font(F_SANS, 36)
     aw = d.textlength(alt, font=f_a)
     if aw > 960:
-        f_a = font(F_SANS, int(40 * 960 / aw))
+        f_a = font(F_SANS, int(36 * 960 / aw))
         aw = d.textlength(alt, font=f_a)
-    d.text(((W - aw) / 2, 345), alt, font=f_a, fill=GRAYT)
+    d.text(((W - aw) / 2, 372), alt, font=f_a, fill=karis(GRAYT, f))
 
 
 def stat_cubugu(img, d, v, E, y, e_pot):
@@ -364,7 +373,7 @@ def uret(cikti):
     E1, E2 = M * G * H1, M * G * H2
     kopma1 = o1.get("kopma")
     # ---- zaman cizelgesi (video saniyesi)
-    A = 3.0                                    # giris
+    A = 1.3                                    # giris (kisa bekleme)
     d1 = s1[-1][0] / SLOW                      # deneme1 suresi
     hold1 = 1.4
     gecis = 0.0
@@ -413,7 +422,7 @@ def uret(cikti):
         h0 = H2 if sahne >= 2 else H1
         E = E2 if sahne >= 2 else E1
         # ---- baslik + alt baslik + formul
-        aralikli(d, (W / 2, 130), "PHYSICS STUDIO", font(F_SANSB, 26), GRAYT, 7)
+        aralikli(d, (W / 2, 180), "PHYSICS STUDIO", font(F_SANS, 24), (150, 146, 138), 10)
         eq = None
         if sahne == 0:
             b, a = "Top halkadan geçer mi?", "Sürtünme yok. Tek fark: bırakıldığı yükseklik."
@@ -437,7 +446,7 @@ def uret(cikti):
         else:
             b, a = "Alt sınır", "Tepede en az v² = gR gerekir."
             eq = r"$h_0\geq 2{,}5\,R$"
-        metin_blok(img, d, b, a)
+        metin_blok(img, d, b, a, tv)
         # ---- yukseklik cizgisi (h0)
         if sahne in (0, 1, 2):
             yy = sy(h0)
