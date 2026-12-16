@@ -1,0 +1,14 @@
+🐦 Kuşlar telde neden çarpılmaz?
+
+Sence yüksek gerilim hattındaki kuşa ne olur?
+
+Herkes "tele konan kuş mutlaka çarpılır" diyor ama...
+Tek tel: iki ayak aynı telde, ayaklar arası gerilim ≈ 0 V → akım geçmez ✅
+İki tel: iki farklı tele dokunursa arada büyük gerilim var → akım geçer ✅
+
+Akımı sürükleyen gerilim farkıdır. Aynı teldeki kuşun ayakları arasında fark yoktur.
+
+Takip edip beğenirsen sevinirim 🙏
+
+Konu - Elektrik Potansiyeli / Potansiyel Fark
+#yks #tytfizik #fizik #elektrik #physicsstudio

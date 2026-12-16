@@ -1,0 +1,14 @@
+🦵 Yüksekten atlayınca dizler neden bükülür?
+
+Sence 1,25 m yükseklikten inerken dizi bükmek neden önemli?
+
+Herkes "dizi bükmek sadece alışkanlık" diyor ama...
+Dizler sert, 0,1 s: kuvvet ≈ 3000 N ✅
+Dizler bükük, 0,4 s: kuvvet ≈ 750 N ✅
+
+Durma süresi 4 kat uzayınca ortalama kuvvet 4 kat azalır.
+
+Takip edip beğenirsen sevinirim 🙏
+
+Konu - İtme ve Momentum
+#yks #tytfizik #fizik #momentum #physicsstudio
