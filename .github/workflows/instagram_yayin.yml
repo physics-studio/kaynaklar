@@ -1,0 +1,34 @@
+name: Instagram yayın (ücretsiz)
+on:
+  workflow_dispatch:
+    inputs:
+      kuru:
+        description: "Kuru deneme: yayınlamadan sadece ne yayınlanacağını yaz (true/false)"
+        default: "true"
+  # Otomatik çalışma KAPALI. IG_USER_ID ve IG_TOKEN secret'ları girilip kuru denemeden sonra açılacak:
+  # schedule:
+  #   - cron: "*/10 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: instagram-yayin
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Yayınla
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          KURU: ${{ inputs.kuru == 'false' && '0' || '1' }}
+        run: python yayin/yayin.py
+      - name: Takvimi kaydet
+        run: |
+          git config user.name "yayin-bot"
+          git config user.email "yayin-bot@users.noreply.github.com"
+          git add yayin/takvim.json
+          git diff --cached --quiet || (git commit -m "Yayin durumu guncellendi" && git pull --rebase -q && git push)

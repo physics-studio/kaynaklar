@@ -1,0 +1,80 @@
+[
+ {
+  "tur": "reel",
+  "zaman": "2026-12-16T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kapi_sessiz.mp4",
+  "aciklama": "🚪 Kapıyı menteşeden uzak itmek neden kolay?\n\nSence kapıyı menteşeye yakın mı, uzaktan mı itmek daha az güç ister?\n\nHerkes \"fark etmez, kapı aynı kapı\" diyor ama...\nMenteşeye yakın (0,3 m): kuvvet 60 N ✅\nKapının ucu (0,9 m): kuvvet 20 N ✅\n\nKuvvet kolu 3 kat uzayınca gereken kuvvet 3 kat azalır.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Tork / Kuvvet Kolu\n#yks #tytfizik #fizik #tork #physicsstudio",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-16T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kapi_sessiz.mp4",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-17T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kumsal_sessiz.mp4",
+  "aciklama": "🏖️ Kum neden sudan çabuk ısınır?\n\nSence aynı ısıyı alan su ile kum aynı kadar mı ısınır?\n\nHerkes \"ikisi de aynı kadar ısınır\" diyor ama...\n1 kg su: 4200 J → yalnızca 1 °C ✅\n1 kg kum: 4200 J → yaklaşık 5 °C ✅\n\nÖzısısı küçük olan çabuk ısınır, çabuk soğur. Su ise yavaş ısınır.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Özısı / Isı Alışverişi\n#yks #tytfizik #fizik #isi #physicsstudio",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-17T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kumsal_sessiz.mp4",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-17T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/diz_sessiz.mp4",
+  "aciklama": "🦵 Yüksekten atlayınca dizler neden bükülür?\n\nSence 1,25 m yükseklikten inerken dizi bükmek neden önemli?\n\nHerkes \"dizi bükmek sadece alışkanlık\" diyor ama...\nDizler sert, 0,1 s: kuvvet ≈ 3000 N ✅\nDizler bükük, 0,4 s: kuvvet ≈ 750 N ✅\n\nDurma süresi 4 kat uzayınca ortalama kuvvet 4 kat azalır.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - İtme ve Momentum\n#yks #tytfizik #fizik #momentum #physicsstudio",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-17T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/diz_sessiz.mp4",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-18T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ses_suda_sessiz.mp4",
+  "aciklama": "🌊 Ses suda mı havada mı daha hızlı?\n\nSence 1 km öteden gelen ses sana kaç saniyede ulaşır?\n\nHerkes \"ses her yerde aynı hızda gider\" diyor ama...\nHavada (340 m/s): 1 km için ≈ 2,9 s ✅\nSuda (1500 m/s): 1 km için ≈ 0,67 s ✅\n\nSes suda yaklaşık 4,4 kat hızlı gider.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Ses Dalgalarının Yayılması\n#yks #tytfizik #fizik #ses #physicsstudio",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-18T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ses_suda_sessiz.mp4",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-18T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/rampa_sessiz.mp4",
+  "aciklama": "🛠️ Rampa işi azaltır mı?\n\nSence 600 N'luk yükü 2 m yukarı çıkarırken rampa kullanırsak iş azalır mı?\n\nHerkes \"rampa işimizi azaltıyor\" diyor ama...\nDüz kaldırma: 600 N × 2 m = 1200 J ✅\n6 m rampa: 200 N × 6 m = 1200 J ✅\n\nKuvvet 3 kat azalır, yol 3 kat uzar. İş aynı kalır.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - İş / Basit Makineler\n#yks #tytfizik #fizik #is #physicsstudio",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-18T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/rampa_sessiz.mp4",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-19T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ampul_sessiz.mp4",
+  "aciklama": "💡 Evde prizler neden paralel bağlı?\n\nSence iki ampulü seri bağlarsak parlaklık nasıl değişir?\n\nHerkes \"seri ya da paralel, ampul aynı yanar\" diyor ama...\nSeri: her ampul 6 V, 6 W (loş yanar) ✅\nParalel: her ampul 12 V, 24 W (tam parlak) ✅\n\nParalelde her ampul tam gerilim alır. Biri patlasa diğeri yanar.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Elektrik Devreleri / Seri - Paralel\n#yks #tytfizik #fizik #elektrik #physicsstudio",
+  "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-19T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ampul_sessiz.mp4",
+  "durum": "beklemede-kapali"
+ }
+]
