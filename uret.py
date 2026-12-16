@@ -660,7 +660,7 @@ def video_uret(k, cikis="videolar"):
         yol = f"{gecici}/p{i}.mp3"
         if os.environ.get("SESSIZ") == "1":
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
-                            "-t", "3.5", yol], check=True)
+                            "-t", os.environ.get("SESSIZ_SN", "5.5"), yol], check=True)
         else:
             for deneme in range(3):
                 try:

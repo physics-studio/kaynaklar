@@ -21,6 +21,9 @@ on:
       ses:
         description: "Gemini ses adı (boş = Puck)"
         default: ""
+      sessiz:
+        description: "Sesiz video (true/false)"
+        default: "false"
       yeniden:
         description: "Var olan videoları da yeniden üret (true/false)"
         default: "false"
@@ -73,9 +76,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_SES: ${{ inputs.ses }}
           TEMA: ${{ inputs.tema }}
+          SESSIZ: ${{ inputs.sessiz == 'true' && '1' || '0' }}
           SES_MOTORU: ${{ inputs.motor }}
           PIPER_SES: ${{ inputs.piper_ses }}
-          VIDEO_EK: ${{ format('{0}{1}{2}', inputs.tema == 'sinematik' && '_sin' || inputs.tema == 'newton' && '_newton' || inputs.tema == 'tahta' && '_tahta' || '', inputs.motor == 'piper' && format('_{0}', inputs.piper_ses) || '', inputs.ses && format('_{0}', inputs.ses) || '') }}
+          VIDEO_EK: ${{ format('{0}{1}{2}{3}', inputs.sessiz == 'true' && '_sessiz' || '', inputs.tema == 'sinematik' && '_sin' || inputs.tema == 'newton' && '_newton' || inputs.tema == 'tahta' && '_tahta' || '', inputs.motor == 'piper' && format('_{0}', inputs.piper_ses) || '', inputs.ses && format('_{0}', inputs.ses) || '') }}
         run: |
           if [ -n "${{ inputs.konu }}" ]; then
             python uret.py --konu "${{ inputs.konu }}"
