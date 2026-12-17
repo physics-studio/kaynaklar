@@ -92,5 +92,13 @@
   "aciklama": "⏱️ Sarkacın boyu 4 katına çıkarsa periyot ne olur?\n\nSence 4 kat uzun sarkaç 4 kat mı yavaş sallanır?\n\n1 m sarkaç: T ≈ 2,0 s ✅\n4 m sarkaç: T ≈ 4,0 s ✅\n\nT = 2π√(L/g) olduğu için boy 4 kat artınca periyot yalnızca 2 kat artar. Kütle periyodu etkilemez.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Basit Sarkaç / Periyot\n#yks #tytfizik #fizik #sarkac #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sarkac.jpg"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-18T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/yay_muzik.mp4",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/yay.jpg",
+  "aciklama": "🔩 Yay kaç cm uzar?\n\nSence yayın ucuna 1, 2 ve 3 kg asarsak uzama nasıl değişir?\n\n1 kg: 9,8 cm ✅\n2 kg: 19,6 cm ✅\n3 kg: 29,4 cm ✅\n\nHooke yasası: F = k·x. Kuvvet 2 katına çıkınca uzama da 2 katına çıkar. Grafik orijinden geçen bir doğrudur. (k = 100 N/m)\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Hooke Yasası / Yay Kuvveti\n#yks #tytfizik #fizik #yay #physicsstudio",
+  "durum": "bekliyor"
  }
 ]
