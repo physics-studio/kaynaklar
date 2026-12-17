@@ -76,5 +76,19 @@
   "zaman": "2026-12-19T12:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ampul_sessiz.mp4",
   "durum": "beklemede-kapali"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-17T13:50",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/egik_atis_muzik.mp4",
+  "aciklama": "🎯 En uzağa hangi açıyla atılır?\n\nSence aynı hızla atılan topu en uzağa kaç derecede atarsak gider?\n\n30°: 19,9 m ✅\n60°: 19,9 m (aynı yere düştü!) ✅\n45°: 22,9 m 🏆\n\nSürtünme yokken menzil R = v₀² sin2θ / g. En büyük değer 45°'de. Tümler açılar (30° ve 60°) aynı menzile ulaşır.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Eğik Atış / Menzil\n#yks #tytfizik #fizik #egikatis #physicsstudio",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-17T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_muzik.mp4",
+  "aciklama": "⏱️ Sarkacın boyu 4 katına çıkarsa periyot ne olur?\n\nSence 4 kat uzun sarkaç 4 kat mı yavaş sallanır?\n\n1 m sarkaç: T ≈ 2,0 s ✅\n4 m sarkaç: T ≈ 4,0 s ✅\n\nT = 2π√(L/g) olduğu için boy 4 kat artınca periyot yalnızca 2 kat artar. Kütle periyodu etkilemez.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Basit Sarkaç / Periyot\n#yks #tytfizik #fizik #sarkac #physicsstudio",
+  "durum": "bekliyor"
  }
 ]
