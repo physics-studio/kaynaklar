@@ -4,7 +4,7 @@ IG_USER_ID, IG_TOKEN. Kodda/depoda anahtar YOKTUR."""
 import json, os, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
-API = "https://graph.facebook.com/v21.0"
+API = "https://graph.facebook.com/v21.0"  # main() token turune gore graph.instagram.com a cevirir
 TR = timezone(timedelta(hours=3))
 YOL = os.path.join(os.path.dirname(__file__), "takvim.json")
 GECIKME_SAAT = 6  # bundan eski kacmis yayinlar atlanir (toplu yayin olmasin)
@@ -49,6 +49,9 @@ def main():
     ig, token = os.environ.get("IG_USER_ID"), os.environ.get("IG_TOKEN")
     if not ig or not token:
         sys.exit("IG_USER_ID / IG_TOKEN secret tanimli degil.")
+    global API
+    if token.startswith("IG"):  # Instagram Login tokeni (IGAA...) -> graph.instagram.com
+        API = "https://graph.instagram.com/v21.0"
     kuru = os.environ.get("KURU") == "1"
     takvim = json.load(open(YOL, encoding="utf-8"))
     simdi = datetime.now(TR)
