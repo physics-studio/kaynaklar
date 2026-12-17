@@ -5,9 +5,9 @@ on:
       kuru:
         description: "Kuru deneme: yayınlamadan sadece ne yayınlanacağını yaz (true/false)"
         default: "true"
-  # Otomatik çalışma KAPALI. IG_USER_ID ve IG_TOKEN secret'ları girilip kuru denemeden sonra açılacak:
-  # schedule:
-  #   - cron: "*/10 * * * *"
+  # Otomatik çalışma AÇIK (token süresiz, ilk gerçek yayın 17.12 başarılı). Takvimde "bekliyor" olanlar zamanı gelince atılır.
+  schedule:
+    - cron: "*/10 * * * *"
 permissions:
   contents: write
 concurrency:
