@@ -24,7 +24,7 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          KURU: ${{ inputs.kuru == 'false' && '0' || '1' }}
+          KURU: ${{ github.event_name == 'schedule' && '0' || (inputs.kuru == 'false' && '0' || '1') }}
         run: python yayin/yayin.py
       - name: Takvimi kaydet
         run: |
