@@ -90,6 +90,7 @@
   "zaman": "2026-12-17T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_muzik.mp4",
   "aciklama": "⏱️ Sarkacın boyu 4 katına çıkarsa periyot ne olur?\n\nSence 4 kat uzun sarkaç 4 kat mı yavaş sallanır?\n\n1 m sarkaç: T ≈ 2,0 s ✅\n4 m sarkaç: T ≈ 4,0 s ✅\n\nT = 2π√(L/g) olduğu için boy 4 kat artınca periyot yalnızca 2 kat artar. Kütle periyodu etkilemez.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Basit Sarkaç / Periyot\n#yks #tytfizik #fizik #sarkac #physicsstudio",
-  "durum": "bekliyor"
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sarkac.jpg"
  }
 ]

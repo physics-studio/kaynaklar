@@ -32,6 +32,8 @@ def yayinla(ig, token, oge):
         p["media_type"] = "REELS"
         p["caption"] = oge.get("aciklama", "")
         p["share_to_feed"] = "true"
+        if oge.get("kapak"):
+            p["cover_url"] = oge["kapak"]
     kap = istek(f"{ig}/media", p)["id"]
     for _ in range(40):  # isleme bitene kadar bekle (en fazla ~10 dk)
         d = istek(kap, {"fields": "status_code", "access_token": token}, "GET")
