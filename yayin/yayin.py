@@ -47,6 +47,21 @@ def yayinla(ig, token, oge):
     return istek(f"{ig}/media_publish", {"creation_id": kap, "access_token": token})["id"]
 
 
+def dm_kurali_ekle(oge):
+    """Reel yayinlaninca yorum->DM kuralini dm/kurallar.json'a yazar (Worker bu dosyayi okur).
+    takvim ogesinde: "dm": {"ad": "yay", "baslik": "...", "kelime": "yay", "link": "https://..."}"""
+    yol = os.path.join(os.path.dirname(YOL), "..", "dm", "kurallar.json")
+    d = oge["dm"]
+    try:
+        kurallar = json.load(open(yol, encoding="utf-8"))
+        kurallar = [k for k in kurallar if k.get("ad") != d["ad"]]
+        kurallar.append({"ad": d["ad"], "baslik": d["baslik"], "kelime": d["kelime"], "media": [oge["medya_id"]], "link": d["link"]})
+        json.dump(kurallar, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("DM kurali eklendi:", d["ad"])
+    except Exception as e:
+        print("DM kurali eklenemedi:", e)
+
+
 def main():
     ig, token = os.environ.get("IG_USER_ID"), os.environ.get("IG_TOKEN")
     if not ig or not token:
@@ -72,6 +87,8 @@ def main():
         try:
             oge["medya_id"] = yayinla(ig, token, oge)
             oge["durum"] = "yayinlandi"
+            if oge.get("dm") and oge["tur"] == "reel":
+                dm_kurali_ekle(oge)
         except Exception as e:
             oge["durum"] = "hata"
             oge["hata"] = str(e)[:300]
