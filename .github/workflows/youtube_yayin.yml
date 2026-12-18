@@ -5,9 +5,8 @@ on:
       kuru:
         description: "Kuru deneme: yayınlamadan sadece ne yayınlanacağını yaz (true/false)"
         default: "true"
-  # Otomatik çalışma KAPALI. YT_* secret'ları girilip kuru denemeden sonra açılacak:
-  # schedule:
-  #   - cron: "*/10 * * * *"
+  schedule:
+    - cron: "*/10 * * * *"
 permissions:
   contents: write
 concurrency:
