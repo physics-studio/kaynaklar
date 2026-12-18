@@ -110,5 +110,17 @@
   "aciklama": "🧱 Cisim eğik düzlemde ne zaman kayar?\n\nSence rampa yükselirken 2 kg'lık blok kaç derecede kaymaya başlar?\n\nμ = 0,5 için kayma açısı ≈ 26,6° ✅\nBu açıdan sonra mg sinθ, sürtünme sınırı μ·mg cosθ'yı aşar.\n\ntan θ = μ olduğu için kayma açısı yalnızca sürtünme katsayısına bağlıdır, kütleye değil.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Eğik Düzlem / Sürtünme\n#yks #tytfizik #fizik #surtunme #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/egik_duzlem.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-18T12:20",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/yay_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-18T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/egik_duzlem_muzik.mp4",
+  "durum": "bekliyor"
  }
 ]
