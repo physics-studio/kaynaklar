@@ -129,5 +129,25 @@
   "zaman": "2026-12-18T17:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/egik_duzlem_muzik.mp4",
   "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-19T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/young_muzik.mp4",
+  "aciklama": "🌈 Işık iki yarıktan geçerse ne olur?\n\nSence yarıklar birbirinden uzaklaşınca şeritler sıklaşır mı, seyrekleşir mi?\n\nYarık aralığı d iki katına çıkınca şerit aralığı yarıya iner ✅\nΔy = λL / d\n\nPerde uzaklığı L ve dalga boyu λ sabitken şerit aralığı yalnızca d ile ters orantılıdır.\n\n📄 Konu özeti PDF'i için yoruma \"pdf\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Young Çift Yarık Deneyi\n#yks #aytfizik #fizik #young #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/young.jpg",
+  "dm": {
+   "ad": "young",
+   "baslik": "Young Çift Yarık Deneyi",
+   "kelime": "young",
+   "link": "https://physicsstudio.com.tr/konupdf/young.pdf"
+  }
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-19T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/young_muzik.mp4",
+  "durum": "bekliyor"
  }
 ]
