@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "ad": "egik-atis",
+  "baslik": "Eğik Atış",
+  "kelime": "atis",
+  "media": [
+   "17929137822452221"
+  ],
+  "link": "https://physicsstudio.com.tr/konupdf/atis.pdf"
+ },
+ {
+  "ad": "sarkac",
+  "baslik": "Basit Sarkaç",
+  "kelime": "sarkac",
+  "media": [
+   "18131737540854957"
+  ],
+  "link": "https://physicsstudio.com.tr/konupdf/sarkac.pdf"
+ },
+ {
+  "ad": "yay",
+  "baslik": "Yay Sabiti ve Hooke Yasası",
+  "kelime": "yay",
+  "media": [
+   "17916059094303863"
+  ],
+  "link": "https://physicsstudio.com.tr/konupdf/hooke.pdf"
+ }
+]
