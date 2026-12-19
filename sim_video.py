@@ -168,13 +168,14 @@ def eq_img(tex, genislik=900, renk=TXT, boy=170):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     matplotlib.rcParams["mathtext.fontset"] = "stix"
-    fig = plt.figure(figsize=(8, 1.6), dpi=300)
+    fig = plt.figure(figsize=(8, 3.4), dpi=300)
     fig.patch.set_alpha(0)
     fig.text(0.5, 0.5, tex, fontsize=58, ha="center", va="center", color=tuple(c / 255 for c in renk))
     fig.savefig("/tmp/_eq.png", transparent=True, dpi=300)
     plt.close(fig)
     im = Image.open("/tmp/_eq.png").convert("RGBA")
     bb = im.getbbox()
+    bb = (max(0, bb[0] - 14), max(0, bb[1] - 14), min(im.width, bb[2] + 14), min(im.height, bb[3] + 14))
     im = im.crop(bb)
     o = min(genislik / im.width, boy / im.height)
     im = im.resize((max(1, int(im.width * o)), max(1, int(im.height * o))), Image.LANCZOS)

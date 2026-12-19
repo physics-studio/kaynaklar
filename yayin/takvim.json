@@ -169,5 +169,45 @@
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/doppler_muzik.mp4",
   "durum": "yayinlandi",
   "medya_id": "18663628648021689"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-20T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cembersel_muzik.mp4",
+  "aciklama": "🎯 Çembersel harekette ip kopunca top nereye gider?\n\nSence top merkeze mi, dışarı mı, yoksa başka bir yöne mi gider?\n\nİp kopunca merkeze çeken kuvvet kalmaz, top hızının yönünde (teğet) düz gider ✅\nF = m v² / r\n\nm = 2 kg, r = 1,5 m, T = 3 s için v = 3,14 m/s ve F ≈ 13,2 N.\n\n📄 Konu özeti PDF'i için yoruma \"cembersel\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Düzgün Çembersel Hareket\n#yks #tytfizik #fizik #cembersel #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cembersel.jpg",
+  "dm": {
+   "ad": "cembersel",
+   "baslik": "Düzgün Çembersel Hareket",
+   "kelime": "cembersel",
+   "link": "https://physicsstudio.com.tr/konupdf/cembersel.pdf"
+  }
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-20T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cembersel_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-20T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/newton_muzik.mp4",
+  "aciklama": "🧱 Kuvvet iki katına çıkınca ivme ne olur?\n\nSence kütle iki katına çıkarsa ivme artar mı, azalır mı?\n\nKuvvet iki katına çıkınca ivme de iki katına çıkar. Kütle iki katına çıkınca ivme yarıya iner ✅\na = F / m\n\n📄 Konu özeti PDF'i için yoruma \"newton\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Newton'un Hareket Yasaları\n#yks #tytfizik #fizik #newton #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/newton.jpg",
+  "dm": {
+   "ad": "newton",
+   "baslik": "Newton'un Hareket Yasaları",
+   "kelime": "newton",
+   "link": "https://physicsstudio.com.tr/konupdf/newton.pdf"
+  }
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-20T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/newton_muzik.mp4",
+  "durum": "bekliyor"
  }
 ]
