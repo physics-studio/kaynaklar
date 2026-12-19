@@ -159,8 +159,9 @@
   "zaman": "2026-12-19T18:30",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/doppler_muzik.mp4",
   "aciklama": "🚑 Geçen ambulansın sesi neden değişir?\n\nSence yaklaşırken ses ince mi olur, kalın mı?\n\nKaynak hareket edince dalgalar önde sıkışır, arkada seyrekleşir ✅\nf′ = f₀ · v / (v ∓ vₛ)\n\nvₛ = 0,6 v için önde 2,5 f₀, arkada 0,63 f₀ duyulur.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Doppler Olayı\n#yks #aytfizik #fizik #doppler #physicsstudio",
-  "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/doppler.jpg"
+  "durum": "yayinlandi",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/doppler.jpg",
+  "medya_id": "18105721328384005"
  },
  {
   "tur": "story",
