@@ -279,5 +279,67 @@
   "zaman": "2026-12-22T17:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/euler_sarmal_muzik.mp4",
   "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-23T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_yarik_muzik.mp4",
+  "aciklama": "Elektronlar perdeye tek tek çarpıyor, ama yeterince çoğalınca çizgili bir desen beliriyor. Çift yarık deneyinde elektronlar dalga gibi davranıyor. #fizik #kuantum #cifyarik #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_yarik.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-23T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_yarik_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-23T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lissajous_muzik.mp4",
+  "aciklama": "İki titreşimi dik yönde birleştirince desen çıkıyor. Frekans oranı 1:2, 3:2, 3:4, 5:4 olduğunda her seferinde başka bir şekil oluşuyor. #fizik #titresim #lissajous #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/lissajous.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-23T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lissajous_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-24T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kaldirma_muzik.mp4",
+  "aciklama": "Aynı çelik, iki şekil: küp batıyor, kâse yüzüyor. Batan hacim arttıkça kaldırma kuvveti artıyor. Kâse, kendi ağırlığını taşıyacak kadar su yerini değiştirince yüzüyor. #fizik #kaldirmakuvveti #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kaldirma.jpg",
+  "dm": {
+   "ad": "kaldirma",
+   "baslik": "Kaldırma Kuvveti",
+   "kelime": "kaldirma",
+   "link": "https://physicsstudio.com.tr/konupdf/kaldirma.pdf"
+  }
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-24T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kaldirma_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-24T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik.mp4",
+  "aciklama": "İki sarkaç, başlangıçta sadece 0,006 derece farkla bırakılıyor. Birkaç saniye sonra hareketler tamamen ayrılıyor: kaos. #fizik #kaos #sarkac #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_sarkac.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-24T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik.mp4",
+  "durum": "bekliyor"
  }
 ]
