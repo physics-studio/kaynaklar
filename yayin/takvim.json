@@ -197,20 +197,22 @@
   "zaman": "2026-12-20T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/newton_muzik.mp4",
   "aciklama": "🧱 Kuvvet iki katına çıkınca ivme ne olur?\n\nSence kütle iki katına çıkarsa ivme artar mı, azalır mı?\n\nKuvvet iki katına çıkınca ivme de iki katına çıkar. Kütle iki katına çıkınca ivme yarıya iner ✅\na = F / m\n\n📄 Konu özeti PDF'i için yoruma \"newton\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Newton'un Hareket Yasaları\n#yks #tytfizik #fizik #newton #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/newton.jpg",
   "dm": {
    "ad": "newton",
    "baslik": "Newton'un Hareket Yasaları",
    "kelime": "newton",
    "link": "https://physicsstudio.com.tr/konupdf/newton.pdf"
-  }
+  },
+  "medya_id": "18118746641134576"
  },
  {
   "tur": "story",
   "zaman": "2026-12-20T17:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/newton_muzik.mp4",
-  "durum": "bekliyor"
+  "durum": "yayinlandi",
+  "medya_id": "18182485066451669"
  },
  {
   "tur": "reel",
