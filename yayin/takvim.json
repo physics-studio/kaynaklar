@@ -175,20 +175,22 @@
   "zaman": "2026-12-20T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cembersel_muzik.mp4",
   "aciklama": "🎯 Çembersel harekette ip kopunca top nereye gider?\n\nSence top merkeze mi, dışarı mı, yoksa başka bir yöne mi gider?\n\nİp kopunca merkeze çeken kuvvet kalmaz, top hızının yönünde (teğet) düz gider ✅\nF = m v² / r\n\nm = 2 kg, r = 1,5 m, T = 3 s için v = 3,14 m/s ve F ≈ 13,2 N.\n\n📄 Konu özeti PDF'i için yoruma \"cembersel\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Düzgün Çembersel Hareket\n#yks #tytfizik #fizik #cembersel #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cembersel.jpg",
   "dm": {
    "ad": "cembersel",
    "baslik": "Düzgün Çembersel Hareket",
    "kelime": "cembersel",
    "link": "https://physicsstudio.com.tr/konupdf/cembersel.pdf"
-  }
+  },
+  "medya_id": "17992747979882287"
  },
  {
   "tur": "story",
   "zaman": "2026-12-20T12:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cembersel_muzik.mp4",
-  "durum": "bekliyor"
+  "durum": "yayinlandi",
+  "medya_id": "18041239958904828"
  },
  {
   "tur": "reel",
