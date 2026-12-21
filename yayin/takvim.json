@@ -219,19 +219,21 @@
   "zaman": "2026-12-21T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/besik_muzik.mp4",
   "aciklama": "🔨 Newton beşiğinde 2 top bırakınca kaç top kalkar?\n\nSence 1 top 2 katı hızla mı çıkar, yoksa 2 top mu kalkar?\n\nÇarpışmada hem momentum hem enerji korunur. Bırakılan kaç top varsa o kadarı kalkar ✅\np = m v   ve   E = ½ m v²\n\n1 top 2v ile çıksaydı momentum aynı kalırdı ama enerji ½(2m)v² ≠ ½m(2v)² olurdu, yani tutmazdı.\n\n📄 Konu özeti PDF'i için yoruma \"momentum\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - İtme ve Momentum\n#yks #tytfizik #fizik #momentum #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/besik.jpg",
   "dm": {
    "ad": "momentum",
    "baslik": "İtme ve Momentum",
    "kelime": "momentum",
    "link": "https://physicsstudio.com.tr/konupdf/momentum.pdf"
-  }
+  },
+  "medya_id": "17903606001654891"
  },
  {
   "tur": "story",
   "zaman": "2026-12-21T12:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/besik_muzik.mp4",
-  "durum": "bekliyor"
+  "durum": "yayinlandi",
+  "medya_id": "17922709038558006"
  }
 ]
