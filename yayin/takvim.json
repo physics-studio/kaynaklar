@@ -235,5 +235,115 @@
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/besik_muzik.mp4",
   "durum": "yayinlandi",
   "medya_id": "17922709038558006"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-25T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik.mp4",
+  "aciklama": "π bir kesir olsaydı bu eğri bir gün kapanırdı. 7 turda (22/7) ve 113 turda (355/113) başlangıca çok yaklaşıyor ama hiç değmiyor. Ekrandaki uzaklık sayısı hiçbir zaman sıfır olmuyor. #fizik #matematik #pi #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/pi_zoom.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-25T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-22T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cukur_ayna_muzik.mp4",
+  "aciklama": "🪞 Çukur aynada görüntü neden birden düzleşiyor?\n\nSence mumu çukur aynaya yaklaştırdıkça görüntü hep aynı kalır mı?\n\nKalmaz. Mum merkezden odağa yaklaştıkça görüntü ters ve büyük olur, odak noktasında görüntü sonsuza gider, odağı geçince görüntü düz ve büyük (sanal) olur ✅\n1/f = 1/dₒ + 1/dᵢ   (f = R/2)\n\nTam merkezde: ters, aynı boy, gerçek.\nMerkez ile odak arası: ters, büyük, gerçek.\nOdak ile ayna arası: düz, büyük, sanal.\n\n📄 Konu özeti PDF'i için yoruma \"ayna\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Çukur Ayna / Görüntü Oluşumu\n#yks #tytfizik #fizik #ayna #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cukur_ayna.jpg",
+  "dm": {
+   "ad": "cukur-ayna",
+   "baslik": "Çukur Ayna ve Görüntü Oluşumu",
+   "kelime": "ayna",
+   "link": "https://physicsstudio.com.tr/konupdf/ayna.pdf"
+  }
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-22T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cukur_ayna_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-22T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/euler_sarmal_muzik.mp4",
+  "aciklama": "e^(iωt) = cos ωt + i sin ωt. Aynı hızla dönen iki noktanın sarmalları hiçbir yerde birbirine değmiyor. Hızlar 1'e 2 olunca sarmallar kesişiyor ve noktalar buluşuyor. #fizik #matematik #euler #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/euler.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-22T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/euler_sarmal_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-23T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_yarik_muzik.mp4",
+  "aciklama": "Elektronlar perdeye tek tek çarpıyor, ama yeterince çoğalınca çizgili bir desen beliriyor. Çift yarık deneyinde elektronlar dalga gibi davranıyor. #fizik #kuantum #cifyarik #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_yarik.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-23T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_yarik_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-23T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lissajous_muzik.mp4",
+  "aciklama": "İki titreşimi dik yönde birleştirince desen çıkıyor. Frekans oranı 1:2, 3:2, 3:4, 5:4 olduğunda her seferinde başka bir şekil oluşuyor. #fizik #titresim #lissajous #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/lissajous.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-23T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lissajous_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-24T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kaldirma_muzik.mp4",
+  "aciklama": "Aynı çelik, iki şekil: küp batıyor, kâse yüzüyor. Batan hacim arttıkça kaldırma kuvveti artıyor. Kâse, kendi ağırlığını taşıyacak kadar su yerini değiştirince yüzüyor. #fizik #kaldirmakuvveti #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kaldirma.jpg",
+  "dm": {
+   "ad": "kaldirma",
+   "baslik": "Kaldırma Kuvveti",
+   "kelime": "kaldirma",
+   "link": "https://physicsstudio.com.tr/konupdf/kaldirma.pdf"
+  }
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-24T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kaldirma_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-24T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik.mp4",
+  "aciklama": "İki sarkaç, başlangıçta sadece 0,006 derece farkla bırakılıyor. Birkaç saniye sonra hareketler tamamen ayrılıyor: kaos. #fizik #kaos #sarkac #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_sarkac.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-24T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik.mp4",
+  "durum": "bekliyor"
  }
 ]
