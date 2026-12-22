@@ -345,5 +345,47 @@
   "zaman": "2026-12-24T17:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik.mp4",
   "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-25T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_dalgasi_muzik.mp4",
+  "aciklama": "15 sarkaç aynı anda bırakılıyor. İpleri farklı boyda olduğu için önce dalgalanıyor, sonra dağılıyor, 20 saniye sonra yine hizaya giriyorlar. Uzun ip daha yavaş sallanır: T = 2π√(L/g).\n\n#fizik #sarkaç #dalga #simülasyon #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sarkac_dalgasi.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-25T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_dalgasi_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-26T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/venus_cicegi_muzik.mp4",
+  "aciklama": "Dünya ile Venüs'ü 8 yıl boyunca bir çizgiyle birleştirirsen beş yapraklı bir çiçek çıkıyor. Ama desen tam kapanmıyor: Venüs 8 yıl sonra başladığı yeri yaklaşık 1,5° geçiyor. (Yörüngeler daire kabul edildi, gezegen boyutları ölçekli değil.)\n\n#fizik #astronomi #venüs #kepler #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/venus_cicegi.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-26T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/venus_cicegi_muzik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-26T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/hizli_yol_muzik.mp4",
+  "aciklama": "Üç yol, aynı başlangıç, aynı bitiş. En kısa yol en son geliyor! Kazanan eğrinin adı sikloid. Bir sürprizi daha var: hangi yükseklikten bırakırsan bırak, dibe aynı sürede iniliyor. (Sürtünme yok sayıldı.) Sen hangisini tahmin etmiştin?\n\n#fizik #sikloid #hareket #simülasyon #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/hizli_yol.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-26T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/hizli_yol_muzik.mp4",
+  "durum": "bekliyor"
  }
 ]
