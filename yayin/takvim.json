@@ -197,44 +197,48 @@
   "zaman": "2026-12-20T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/newton_muzik.mp4",
   "aciklama": "🧱 Kuvvet iki katına çıkınca ivme ne olur?\n\nSence kütle iki katına çıkarsa ivme artar mı, azalır mı?\n\nKuvvet iki katına çıkınca ivme de iki katına çıkar. Kütle iki katına çıkınca ivme yarıya iner ✅\na = F / m\n\n📄 Konu özeti PDF'i için yoruma \"newton\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Newton'un Hareket Yasaları\n#yks #tytfizik #fizik #newton #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/newton.jpg",
   "dm": {
    "ad": "newton",
    "baslik": "Newton'un Hareket Yasaları",
    "kelime": "newton",
    "link": "https://physicsstudio.com.tr/konupdf/newton.pdf"
-  }
+  },
+  "medya_id": "18118746641134576"
  },
  {
   "tur": "story",
   "zaman": "2026-12-20T17:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/newton_muzik.mp4",
-  "durum": "bekliyor"
+  "durum": "yayinlandi",
+  "medya_id": "18182485066451669"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-21T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/besik_muzik.mp4",
   "aciklama": "🔨 Newton beşiğinde 2 top bırakınca kaç top kalkar?\n\nSence 1 top 2 katı hızla mı çıkar, yoksa 2 top mu kalkar?\n\nÇarpışmada hem momentum hem enerji korunur. Bırakılan kaç top varsa o kadarı kalkar ✅\np = m v   ve   E = ½ m v²\n\n1 top 2v ile çıksaydı momentum aynı kalırdı ama enerji ½(2m)v² ≠ ½m(2v)² olurdu, yani tutmazdı.\n\n📄 Konu özeti PDF'i için yoruma \"momentum\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - İtme ve Momentum\n#yks #tytfizik #fizik #momentum #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/besik.jpg",
   "dm": {
    "ad": "momentum",
    "baslik": "İtme ve Momentum",
    "kelime": "momentum",
    "link": "https://physicsstudio.com.tr/konupdf/momentum.pdf"
-  }
+  },
+  "medya_id": "17903606001654891"
  },
  {
   "tur": "story",
   "zaman": "2026-12-21T12:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/besik_muzik.mp4",
-  "durum": "bekliyor"
+  "durum": "yayinlandi",
+  "medya_id": "17922709038558006"
  },
  {
   "tur": "reel",
-  "zaman": "2026-12-21T17:00",
+  "zaman": "2026-12-25T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik.mp4",
   "aciklama": "π bir kesir olsaydı bu eğri bir gün kapanırdı. 7 turda (22/7) ve 113 turda (355/113) başlangıca çok yaklaşıyor ama hiç değmiyor. Ekrandaki uzaklık sayısı hiçbir zaman sıfır olmuyor. #fizik #matematik #pi #physicsstudio",
   "durum": "bekliyor",
@@ -242,7 +246,7 @@
  },
  {
   "tur": "story",
-  "zaman": "2026-12-21T17:05",
+  "zaman": "2026-12-25T12:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik.mp4",
   "durum": "bekliyor"
  },
