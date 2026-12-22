@@ -405,5 +405,145 @@
   "zaman": "2026-12-26T17:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/hizli_yol_muzik.mp4",
   "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-27T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/galton.mp4",
+  "aciklama": "Her top her çivide yazı tura atıyor. Peki sonunda neden hep aynı şekil çıkıyor? Ortaya giden yol çok, kenara giden tek. 👇 Sence en uçtaki kutuya kaç top düşer?\n#fizik #matematik #olasılık #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/galton.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-27T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/galton.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-27T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kara_delik.mp4",
+  "aciklama": "Işığın kütlesi yok, peki kara delik onu nasıl büküyor? Kütle uzay-zamanı büker, ışık da bu eğriliği izler.\n#fizik #karadelik #uzay #görelilik #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kara_delik.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-27T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kara_delik.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-28T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kum_desenleri.mp4",
+  "aciklama": "Titreşen levhada kum neden çizgiler çiziyor? Kum, levhanın kımıldamadığı düğüm çizgilerinde toplanır. (Video sadeleştirilmiş bir modeldir.)\n#fizik #dalga #ses #chladni #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kum_desenleri.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-28T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kum_desenleri.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-28T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/zaman_yavaslamasi.mp4",
+  "aciklama": "Işık hızının %99'uyla giden bir geminin saati, bize göre yaklaşık 7 kat yavaş işler.\n#fizik #görelilik #einstein #zaman #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/zaman_yavaslamasi.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-28T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/zaman_yavaslamasi.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-29T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/aycicegi.mp4",
+  "aciklama": "90°, 137°, 137,5°... Yarım derecelik fark her şeyi değiştiriyor. Altın açı ve Fibonacci sayıları aynı çiçekte.\n#fizik #matematik #altınaçı #fibonacci #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/aycicegi.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-29T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/aycicegi.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-29T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sapan.mp4",
+  "aciklama": "Uzay araçları yakıt harcamadan nasıl hızlanır? Enerjiyi gezegenden ödünç alarak.\n#fizik #uzay #kütleçekim #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sapan.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-29T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sapan.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-30T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lorenz.mp4",
+  "aciklama": "İki başlangıç arasında yalnız 0,001 fark var. Bir süre sonra bambaşka yerdeler. Lorenz çekicisi ve kaos.\n#fizik #kaos #kelebeketkisi #lorenz #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/lorenz.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-30T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lorenz.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-30T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/tunelleme.mp4",
+  "aciklama": "Enerjisi yetmeyen bir parçacık duvarın öbür tarafında bulunabilir. Güneş'in parlaması da buna bağlı.\n#fizik #kuantum #tünelleme #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/tunelleme.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-30T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/tunelleme.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-31T12:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/e_sayisi.mp4",
+  "aciklama": "e sayısı nereden geliyor? (1 + 1/n)^n ifadesinde n büyüdükçe sonuç 2,71828'e yaklaşır.\n#fizik #matematik #esayısı #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/e_sayisi.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-31T12:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/e_sayisi.mp4",
+  "durum": "bekliyor"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2026-12-31T17:00",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_monte_carlo.mp4",
+  "aciklama": "Rastgele noktalarla π bulunur mu? Dairenin içine düşenleri say, toplam nokta sayısına böl, 4 ile çarp.\n#fizik #matematik #pisayısı #montecarlo #physicsstudio",
+  "durum": "bekliyor",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/pi_monte_carlo.jpg"
+ },
+ {
+  "tur": "story",
+  "zaman": "2026-12-31T17:05",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_monte_carlo.mp4",
+  "durum": "bekliyor"
  }
 ]
