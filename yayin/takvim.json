@@ -336,9 +336,15 @@
   "tur": "reel",
   "zaman": "2026-12-24T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik.mp4",
-  "aciklama": "İki sarkaç, başlangıçta sadece 0,006 derece farkla bırakılıyor. Birkaç saniye sonra hareketler tamamen ayrılıyor: kaos. #fizik #kaos #sarkac #physicsstudio",
+  "aciklama": "İki sarkaç, başlangıçta sadece 0,006 derece farkla bırakılıyor. Birkaç saniye sonra hareketler tamamen ayrılıyor: kaos.\n\n📄 Konu özeti PDF'i için yoruma \"kaos\" yaz, DM'ine göndereyim.\n\n#fizik #kaos #sarkac #physicsstudio",
   "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_sarkac.jpg"
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_sarkac.jpg",
+  "dm": {
+   "ad": "kaos",
+   "baslik": "Çift Sarkaç ve Kaos",
+   "kelime": "kaos",
+   "link": "https://physicsstudio.com.tr/konupdf/kaos.pdf"
+  }
  },
  {
   "tur": "story",
