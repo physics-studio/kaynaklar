@@ -140,7 +140,7 @@
   "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/young.jpg",
   "dm": {
-   "ad": "young",
+   "ad": "young-cift-yarik",
    "baslik": "Young Çift Yarık Deneyi",
    "kelime": "young",
    "link": "https://physicsstudio.com.tr/konupdf/young.pdf"
@@ -288,9 +288,15 @@
   "tur": "reel",
   "zaman": "2026-12-23T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_yarik_muzik.mp4",
-  "aciklama": "Elektronlar perdeye tek tek çarpıyor, ama yeterince çoğalınca çizgili bir desen beliriyor. Çift yarık deneyinde elektronlar dalga gibi davranıyor. #fizik #kuantum #cifyarik #physicsstudio",
+  "aciklama": "Elektronlar perdeye tek tek çarpıyor, ama yeterince çoğalınca çizgili bir desen beliriyor. Çift yarık deneyinde elektronlar dalga gibi davranıyor.\n\n📄 Konu özeti PDF'i için yoruma \"yarik\" yaz, DM'ine göndereyim.\n\n#fizik #kuantum #cifyarik #physicsstudio",
   "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_yarik.jpg"
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_yarik.jpg",
+  "dm": {
+   "ad": "young-cift-yarik",
+   "baslik": "Young Çift Yarık Deneyi",
+   "kelime": "yarik",
+   "link": "https://physicsstudio.com.tr/konupdf/young.pdf"
+  }
  },
  {
   "tur": "story",
@@ -356,9 +362,15 @@
   "tur": "reel",
   "zaman": "2026-12-25T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_dalgasi_muzik.mp4",
-  "aciklama": "15 sarkaç aynı anda bırakılıyor. İpleri farklı boyda olduğu için önce dalgalanıyor, sonra dağılıyor, 20 saniye sonra yine hizaya giriyorlar. Uzun ip daha yavaş sallanır: T = 2π√(L/g).\n\n#fizik #sarkaç #dalga #simülasyon #physicsstudio",
+  "aciklama": "15 sarkaç aynı anda bırakılıyor. İpleri farklı boyda olduğu için önce dalgalanıyor, sonra dağılıyor, 20 saniye sonra yine hizaya giriyorlar. Uzun ip daha yavaş sallanır: T = 2π√(L/g).\n\n📄 Konu özeti PDF'i için yoruma \"sarkac\" yaz, DM'ine göndereyim.\n\n#fizik #sarkaç #dalga #simülasyon #physicsstudio",
   "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sarkac_dalgasi.jpg"
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sarkac_dalgasi.jpg",
+  "dm": {
+   "ad": "sarkac-dalgasi",
+   "baslik": "Periyodik Hareket: Sarkaçlar",
+   "kelime": "sarkac",
+   "link": "https://physicsstudio.com.tr/konupdf/sarkac.pdf"
+  }
  },
  {
   "tur": "story",
