@@ -277,8 +277,9 @@
   "zaman": "2026-12-22T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/euler_sarmal_muzik.mp4",
   "aciklama": "e^(iωt) = cos ωt + i sin ωt. Aynı hızla dönen iki noktanın sarmalları hiçbir yerde birbirine değmiyor. Hızlar 1'e 2 olunca sarmallar kesişiyor ve noktalar buluşuyor. #fizik #matematik #euler #physicsstudio",
-  "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/euler.jpg"
+  "durum": "yayinlandi",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/euler.jpg",
+  "medya_id": "18107673482548932"
  },
  {
   "tur": "story",
