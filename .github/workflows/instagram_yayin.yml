@@ -8,15 +8,20 @@ on:
   # Otomatik çalışma AÇIK (token süresiz, ilk gerçek yayın 17.12 başarılı). Takvimde "bekliyor" olanlar zamanı gelince atılır.
   schedule:
     - cron: "*/10 * * * *"
+    - cron: "23 3-14 * * *"   # Istanbul 06:23-17:23, yedek baslatmalar
 permissions:
   contents: write
+  actions: write   # bekleme suresi dolunca sonraki calismayi baslatmak icin
 concurrency:
   group: instagram-yayin
 jobs:
   yayin:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # sirada bekleyen calisma eski takvimle yayinlamasin
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -24,11 +29,9 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           KURU: ${{ github.event_name == 'schedule' && '0' || (inputs.kuru == 'false' && '0' || '1') }}
-        run: python yayin/yayin.py
-      - name: Takvimi kaydet
         run: |
           git config user.name "yayin-bot"
           git config user.email "yayin-bot@users.noreply.github.com"
-          git add yayin/takvim.json dm/kurallar.json
-          git diff --cached --quiet || (git commit -m "Yayin durumu guncellendi" && git pull --rebase -q && git push)
+          python -u yayin/dongu.py
