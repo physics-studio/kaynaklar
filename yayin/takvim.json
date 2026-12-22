@@ -255,20 +255,22 @@
   "zaman": "2026-12-22T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cukur_ayna_muzik.mp4",
   "aciklama": "🪞 Çukur aynada görüntü neden birden düzleşiyor?\n\nSence mumu çukur aynaya yaklaştırdıkça görüntü hep aynı kalır mı?\n\nKalmaz. Mum merkezden odağa yaklaştıkça görüntü ters ve büyük olur, odak noktasında görüntü sonsuza gider, odağı geçince görüntü düz ve büyük (sanal) olur ✅\n1/f = 1/dₒ + 1/dᵢ   (f = R/2)\n\nTam merkezde: ters, aynı boy, gerçek.\nMerkez ile odak arası: ters, büyük, gerçek.\nOdak ile ayna arası: düz, büyük, sanal.\n\n📄 Konu özeti PDF'i için yoruma \"ayna\" yaz, DM'ine göndereyim.\n\nTakip edip beğenirsen sevinirim 🙏\n\nKonu - Çukur Ayna / Görüntü Oluşumu\n#yks #tytfizik #fizik #ayna #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cukur_ayna.jpg",
   "dm": {
    "ad": "cukur-ayna",
    "baslik": "Çukur Ayna ve Görüntü Oluşumu",
    "kelime": "ayna",
    "link": "https://physicsstudio.com.tr/konupdf/ayna.pdf"
-  }
+  },
+  "medya_id": "18121584407048098"
  },
  {
   "tur": "story",
   "zaman": "2026-12-22T12:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cukur_ayna_muzik.mp4",
-  "durum": "bekliyor"
+  "durum": "yayinlandi",
+  "medya_id": "18122376188102920"
  },
  {
   "tur": "reel",
