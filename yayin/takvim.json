@@ -293,14 +293,15 @@
   "zaman": "2026-12-23T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_yarik_muzik.mp4",
   "aciklama": "Elektronlar perdeye tek tek çarpıyor, ama yeterince çoğalınca çizgili bir desen beliriyor. Çift yarık deneyinde elektronlar dalga gibi davranıyor.\n\n📄 Konu özeti PDF'i için yoruma \"yarik\" yaz, DM'ine göndereyim.\n\n#fizik #kuantum #cifyarik #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_yarik.jpg",
   "dm": {
    "ad": "young-cift-yarik",
    "baslik": "Young Çift Yarık Deneyi",
    "kelime": "yarik",
    "link": "https://physicsstudio.com.tr/konupdf/young.pdf"
-  }
+  },
+  "medya_id": "18515741908101949"
  },
  {
   "tur": "story",
