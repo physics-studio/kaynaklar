@@ -315,8 +315,9 @@
   "zaman": "2026-12-23T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lissajous_muzik.mp4",
   "aciklama": "İki titreşimi dik yönde birleştirince desen çıkıyor. Frekans oranı 1:2, 3:2, 3:4, 5:4 olduğunda her seferinde başka bir şekil oluşuyor. #fizik #titresim #lissajous #physicsstudio",
-  "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/lissajous.jpg"
+  "durum": "yayinlandi",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/lissajous.jpg",
+  "medya_id": "18153043285575696"
  },
  {
   "tur": "story",
