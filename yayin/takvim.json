@@ -331,14 +331,15 @@
   "zaman": "2026-12-24T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kaldirma_muzik_kanca.mp4",
   "aciklama": "Aynı çelik, iki şekil: küp batıyor, kâse yüzüyor. Batan hacim arttıkça kaldırma kuvveti artıyor. Kâse, kendi ağırlığını taşıyacak kadar su yerini değiştirince yüzüyor. #fizik #kaldirmakuvveti #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kaldirma.jpg",
   "dm": {
    "ad": "kaldirma",
    "baslik": "Kaldırma Kuvveti",
    "kelime": "kaldirma",
    "link": "https://physicsstudio.com.tr/konupdf/kaldirma.pdf"
-  }
+  },
+  "medya_id": "18409482166200781"
  },
  {
   "tur": "story",
