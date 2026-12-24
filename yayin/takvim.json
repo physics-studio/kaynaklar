@@ -239,7 +239,7 @@
  {
   "tur": "reel",
   "zaman": "2026-12-25T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik_kanca.mp4",
   "aciklama": "π bir kesir olsaydı bu eğri bir gün kapanırdı. 7 turda (22/7) ve 113 turda (355/113) başlangıca çok yaklaşıyor ama hiç değmiyor. Ekrandaki uzaklık sayısı hiçbir zaman sıfır olmuyor. #fizik #matematik #pi #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/pi_zoom.jpg"
@@ -247,7 +247,7 @@
  {
   "tur": "story",
   "zaman": "2026-12-25T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik_kanca.mp4",
   "durum": "bekliyor"
  },
  {
@@ -369,7 +369,7 @@
  {
   "tur": "reel",
   "zaman": "2026-12-25T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_dalgasi_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_dalgasi_muzik_kanca.mp4",
   "aciklama": "15 sarkaç aynı anda bırakılıyor. İpleri farklı boyda olduğu için önce dalgalanıyor, sonra dağılıyor, 20 saniye sonra yine hizaya giriyorlar. Uzun ip daha yavaş sallanır: T = 2π√(L/g).\n\n📄 Konu özeti PDF'i için yoruma \"sarkac\" yaz, DM'ine göndereyim.\n\n#fizik #sarkaç #dalga #simülasyon #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sarkac_dalgasi.jpg",
@@ -383,13 +383,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-25T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_dalgasi_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_dalgasi_muzik_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-26T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/venus_cicegi_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/venus_cicegi_muzik_kanca.mp4",
   "aciklama": "Dünya ile Venüs'ü 8 yıl boyunca bir çizgiyle birleştirirsen beş yapraklı bir çiçek çıkıyor. Ama desen tam kapanmıyor: Venüs 8 yıl sonra başladığı yeri yaklaşık 1,5° geçiyor. (Yörüngeler daire kabul edildi, gezegen boyutları ölçekli değil.)\n\n#fizik #astronomi #venüs #kepler #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/venus_cicegi.jpg"
@@ -397,13 +397,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-26T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/venus_cicegi_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/venus_cicegi_muzik_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-26T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/hizli_yol_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/hizli_yol_muzik_kanca.mp4",
   "aciklama": "Üç yol, aynı başlangıç, aynı bitiş. En kısa yol en son geliyor! Kazanan eğrinin adı sikloid. Bir sürprizi daha var: hangi yükseklikten bırakırsan bırak, dibe aynı sürede iniliyor. (Sürtünme yok sayıldı.) Sen hangisini tahmin etmiştin?\n\n#fizik #sikloid #hareket #simülasyon #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/hizli_yol.jpg"
@@ -411,13 +411,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-26T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/hizli_yol_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/hizli_yol_muzik_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-27T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/galton.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/galton_kanca.mp4",
   "aciklama": "Her top her çivide yazı tura atıyor. Peki sonunda neden hep aynı şekil çıkıyor? Ortaya giden yol çok, kenara giden tek. 👇 Sence en uçtaki kutuya kaç top düşer?\n#fizik #matematik #olasılık #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/galton.jpg"
@@ -425,13 +425,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-27T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/galton.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/galton_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-27T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kara_delik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kara_delik_kanca.mp4",
   "aciklama": "Işığın kütlesi yok, peki kara delik onu nasıl büküyor? Kütle uzay-zamanı büker, ışık da bu eğriliği izler.\n#fizik #karadelik #uzay #görelilik #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kara_delik.jpg"
@@ -439,13 +439,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-27T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kara_delik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kara_delik_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-28T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kum_desenleri.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kum_desenleri_kanca.mp4",
   "aciklama": "Titreşen levhada kum neden çizgiler çiziyor? Kum, levhanın kımıldamadığı düğüm çizgilerinde toplanır. (Video sadeleştirilmiş bir modeldir.)\n#fizik #dalga #ses #chladni #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kum_desenleri.jpg"
@@ -453,13 +453,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-28T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kum_desenleri.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kum_desenleri_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-28T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/zaman_yavaslamasi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/zaman_yavaslamasi_kanca.mp4",
   "aciklama": "Işık hızının %99'uyla giden bir geminin saati, bize göre yaklaşık 7 kat yavaş işler.\n#fizik #görelilik #einstein #zaman #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/zaman_yavaslamasi.jpg"
@@ -467,13 +467,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-28T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/zaman_yavaslamasi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/zaman_yavaslamasi_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-29T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/aycicegi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/aycicegi_kanca.mp4",
   "aciklama": "90°, 137°, 137,5°... Yarım derecelik fark her şeyi değiştiriyor. Altın açı ve Fibonacci sayıları aynı çiçekte.\n#fizik #matematik #altınaçı #fibonacci #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/aycicegi.jpg"
@@ -481,13 +481,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-29T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/aycicegi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/aycicegi_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-29T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sapan.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sapan_kanca.mp4",
   "aciklama": "Uzay araçları yakıt harcamadan nasıl hızlanır? Enerjiyi gezegenden ödünç alarak.\n#fizik #uzay #kütleçekim #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sapan.jpg"
@@ -495,13 +495,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-29T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sapan.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sapan_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-30T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lorenz.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lorenz_kanca.mp4",
   "aciklama": "İki başlangıç arasında yalnız 0,001 fark var. Bir süre sonra bambaşka yerdeler. Lorenz çekicisi ve kaos.\n#fizik #kaos #kelebeketkisi #lorenz #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/lorenz.jpg"
@@ -509,13 +509,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-30T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lorenz.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lorenz_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-30T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/tunelleme.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/tunelleme_kanca.mp4",
   "aciklama": "Enerjisi yetmeyen bir parçacık duvarın öbür tarafında bulunabilir. Güneş'in parlaması da buna bağlı.\n#fizik #kuantum #tünelleme #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/tunelleme.jpg"
@@ -523,13 +523,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-30T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/tunelleme.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/tunelleme_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-31T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/e_sayisi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/e_sayisi_kanca.mp4",
   "aciklama": "e sayısı nereden geliyor? (1 + 1/n)^n ifadesinde n büyüdükçe sonuç 2,71828'e yaklaşır.\n#fizik #matematik #esayısı #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/e_sayisi.jpg"
@@ -537,13 +537,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-31T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/e_sayisi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/e_sayisi_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-31T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_monte_carlo.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_monte_carlo_kanca.mp4",
   "aciklama": "Rastgele noktalarla π bulunur mu? Dairenin içine düşenleri say, toplam nokta sayısına böl, 4 ile çarp.\n#fizik #matematik #pisayısı #montecarlo #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/pi_monte_carlo.jpg"
@@ -551,13 +551,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-31T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_monte_carlo.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_monte_carlo_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-01T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fraktal_8sn.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fraktal_8sn_kanca.mp4",
   "aciklama": "Bu şeklin çevresi kaç?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #fraktal #matematik",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/fraktal_8sn.jpg"
@@ -565,13 +565,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-01T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fraktal_8sn.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fraktal_8sn_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-01T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gokkusagi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gokkusagi_kanca.mp4",
   "aciklama": "Gökkuşağı neden yay şeklinde?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #gökkuşağı #ışık #optik",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/gokkusagi.jpg"
@@ -579,13 +579,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-01T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gokkusagi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gokkusagi_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-02T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/magnus_8sn.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/magnus_8sn_kanca.mp4",
   "aciklama": "Hangi top en uzağa gider?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #magnus #futbolfiziği",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/magnus_8sn.jpg"
@@ -593,13 +593,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-02T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/magnus_8sn.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/magnus_8sn_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-02T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gelgit.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gelgit_kanca.mp4",
   "aciklama": "Deniz neden günde iki kez kabarır?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #gelgit #ay #kütleçekim",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/gelgit.jpg"
@@ -607,13 +607,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-02T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gelgit.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gelgit_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-03T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/mach_8sn.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/mach_8sn_kanca.mp4",
   "aciklama": "Bu patlama nereden çıktı?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #mach #sonikpatlama",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/mach_8sn.jpg"
@@ -621,13 +621,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-03T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/mach_8sn.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/mach_8sn_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-03T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/brown.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/brown_kanca.mp4",
   "aciklama": "Toz tanesi neden yerinde duramaz?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #brownhareketi #atom #einstein",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/brown.jpg"
@@ -635,13 +635,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-03T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/brown.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/brown_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-04T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/coriolis.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/coriolis_kanca.mp4",
   "aciklama": "Düz atılan top neden kıvrılıyor?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #coriolis #fırtına #dönme",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/coriolis.jpg"
@@ -649,13 +649,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-04T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/coriolis.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/coriolis_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-04T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/vuru.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/vuru_kanca.mp4",
   "aciklama": "İki ses neden dalgalı duyulur? Sesi aç.\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #vuru #ses #frekans",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/vuru.jpg"
@@ -663,13 +663,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-04T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/vuru.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/vuru_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-05T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lagrange.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lagrange_kanca.mp4",
   "aciklama": "Uzayda bir cisim nereye park edilir?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #lagrange #jameswebb #uzay",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/lagrange.jpg"
@@ -677,13 +677,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-05T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lagrange.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lagrange_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-05T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/entropi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/entropi_kanca.mp4",
   "aciklama": "Gaz neden kendiliğinden tek köşeye toplanmaz?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #entropi #termodinamik #olasılık",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/entropi.jpg"
@@ -691,13 +691,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-05T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/entropi.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/entropi_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-06T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/polarizasyon.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/polarizasyon_kanca.mp4",
   "aciklama": "İki filtre karartıyor, üçüncüsü nasıl aydınlatıyor?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #polarizasyon #ışık #optik",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/polarizasyon.jpg"
@@ -705,13 +705,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-06T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/polarizasyon.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/polarizasyon_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-06T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/rastgele_yuruyus.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/rastgele_yuruyus_kanca.mp4",
   "aciklama": "Rastgele adım atan biri ne kadar uzaklaşır?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #olasılık #rastgeleyürüyüş #istatistik",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/rastgele_yuruyus.jpg"
@@ -719,13 +719,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-06T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/rastgele_yuruyus.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/rastgele_yuruyus_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-07T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/magnus.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/magnus_kanca.mp4",
   "aciklama": "Dönen top neden eğri gider?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #magnus #falso #futbolfiziği",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/magnus.jpg"
@@ -733,13 +733,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-07T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/magnus.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/magnus_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-07T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fourier.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fourier_kanca.mp4",
   "aciklama": "Sadece dönen dairelerle köşeli bir dalga çizilir mi?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #fourier #matematik #dalga",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/fourier.jpg"
@@ -747,13 +747,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-07T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fourier.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fourier_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-08T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/maxwell_boltzmann.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/maxwell_boltzmann_kanca.mp4",
   "aciklama": "Aynı hızla başlayan tanecikler neden farklı hızlara dağılır?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #gaz #maxwellboltzmann #ısı",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/maxwell_boltzmann.jpg"
@@ -761,13 +761,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-08T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/maxwell_boltzmann.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/maxwell_boltzmann_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-08T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/mach.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/mach_kanca.mp4",
   "aciklama": "Sesten hızlı giden bir uçağın sesi neden patlama gibi duyulur?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #mach #sonikpatlama #ses",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/mach.jpg"
@@ -775,13 +775,13 @@
  {
   "tur": "story",
   "zaman": "2027-01-08T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/mach.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/mach_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2027-01-09T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fraktal.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fraktal_kanca.mp4",
   "aciklama": "Çevresi sonsuz, alanı sonlu bir şekil olabilir mi?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #fraktal #matematik #kaos",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/fraktal.jpg"
@@ -789,7 +789,7 @@
  {
   "tur": "story",
   "zaman": "2027-01-09T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fraktal.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/fraktal_kanca.mp4",
   "durum": "bekliyor"
  }
 ]
