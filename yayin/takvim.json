@@ -329,7 +329,7 @@
  {
   "tur": "reel",
   "zaman": "2026-12-24T12:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kaldirma_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kaldirma_muzik_kanca.mp4",
   "aciklama": "Aynı çelik, iki şekil: küp batıyor, kâse yüzüyor. Batan hacim arttıkça kaldırma kuvveti artıyor. Kâse, kendi ağırlığını taşıyacak kadar su yerini değiştirince yüzüyor. #fizik #kaldirmakuvveti #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kaldirma.jpg",
@@ -343,13 +343,13 @@
  {
   "tur": "story",
   "zaman": "2026-12-24T12:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kaldirma_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kaldirma_muzik_kanca.mp4",
   "durum": "bekliyor"
  },
  {
   "tur": "reel",
   "zaman": "2026-12-24T17:00",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik_kanca.mp4",
   "aciklama": "İki sarkaç, başlangıçta sadece 0,006 derece farkla bırakılıyor. Birkaç saniye sonra hareketler tamamen ayrılıyor: kaos.\n\n📄 Konu özeti PDF'i için yoruma \"kaos\" yaz, DM'ine göndereyim.\n\n#fizik #kaos #sarkac #physicsstudio",
   "durum": "bekliyor",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/cift_sarkac.jpg",
@@ -363,7 +363,7 @@
  {
   "tur": "story",
   "zaman": "2026-12-24T17:05",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik.mp4",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_sarkac_muzik_kanca.mp4",
   "durum": "bekliyor"
  },
  {
