@@ -184,6 +184,11 @@ def eq_img(tex, genislik=900, renk=TXT, boy=170):
 
 
 def aralikli(d, xy, s, f, fill, aralik=6, ortala=True):
+    if s == "PHYSICS STUDIO":  # eski baslik yerine yeni logo (marka/logo_ust.png)
+        import os
+        logo = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "marka", "logo_ust.png")).convert("RGBA")
+        d._image.paste(logo, (int(xy[0] - logo.width / 2), int(xy[1] + f.size / 2 - logo.height / 2)), logo)
+        return
     w = sum(d.textlength(c, font=f) + aralik for c in s) - aralik
     x, y = xy
     if ortala:
