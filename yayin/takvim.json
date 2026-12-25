@@ -241,14 +241,14 @@
   "zaman": "2026-12-25T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik_kanca.mp4",
   "aciklama": "π bir kesir olsaydı bu eğri bir gün kapanırdı. 7 turda (22/7) ve 113 turda (355/113) başlangıca çok yaklaşıyor ama hiç değmiyor. Ekrandaki uzaklık sayısı hiçbir zaman sıfır olmuyor. #fizik #matematik #pi #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "beklet",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/pi_zoom.jpg"
  },
  {
   "tur": "story",
   "zaman": "2026-12-25T12:05",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/pi_zoom_muzik_kanca.mp4",
-  "durum": "bekliyor"
+  "durum": "beklet"
  },
  {
   "tur": "reel",
