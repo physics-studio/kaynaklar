@@ -204,7 +204,8 @@
    "shorts",
    "physicsstudio"
   ],
-  "durum": "bekliyor"
+  "durum": "hata",
+  "hata": "token HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
  },
  {
   "zaman": "2026-12-26T10:00:00",
