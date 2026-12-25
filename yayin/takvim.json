@@ -376,14 +376,15 @@
   "zaman": "2026-12-25T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sarkac_dalgasi_muzik_kanca.mp4",
   "aciklama": "15 sarkaç aynı anda bırakılıyor. İpleri farklı boyda olduğu için önce dalgalanıyor, sonra dağılıyor, 20 saniye sonra yine hizaya giriyorlar. Uzun ip daha yavaş sallanır: T = 2π√(L/g).\n\n📄 Konu özeti PDF'i için yoruma \"sarkac\" yaz, DM'ine göndereyim.\n\n#fizik #sarkaç #dalga #simülasyon #physicsstudio",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sarkac_dalgasi.jpg",
   "dm": {
    "ad": "sarkac-dalgasi",
    "baslik": "Periyodik Hareket: Sarkaçlar",
    "kelime": "sarkac",
    "link": "https://physicsstudio.com.tr/konupdf/sarkac.pdf"
-  }
+  },
+  "medya_id": "17914166775327414"
  },
  {
   "tur": "story",
