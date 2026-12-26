@@ -398,8 +398,9 @@
   "zaman": "2026-12-26T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/venus_cicegi_muzik_kanca.mp4",
   "aciklama": "Dünya ile Venüs'ü 8 yıl boyunca bir çizgiyle birleştirirsen beş yapraklı bir çiçek çıkıyor. Ama desen tam kapanmıyor: Venüs 8 yıl sonra başladığı yeri yaklaşık 1,5° geçiyor. (Yörüngeler daire kabul edildi, gezegen boyutları ölçekli değil.)\n\n#fizik #astronomi #venüs #kepler #physicsstudio",
-  "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/venus_cicegi.jpg"
+  "durum": "yayinlandi",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/venus_cicegi.jpg",
+  "medya_id": "18026059082731767"
  },
  {
   "tur": "story",
