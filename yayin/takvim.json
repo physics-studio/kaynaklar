@@ -414,8 +414,9 @@
   "zaman": "2026-12-26T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/hizli_yol_muzik_kanca.mp4",
   "aciklama": "Üç yol, aynı başlangıç, aynı bitiş. En kısa yol en son geliyor! Kazanan eğrinin adı sikloid. Bir sürprizi daha var: hangi yükseklikten bırakırsan bırak, dibe aynı sürede iniliyor. (Sürtünme yok sayıldı.) Sen hangisini tahmin etmiştin?\n\n#fizik #sikloid #hareket #simülasyon #physicsstudio",
-  "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/hizli_yol.jpg"
+  "durum": "yayinlandi",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/hizli_yol.jpg",
+  "medya_id": "17942966892408047"
  },
  {
   "tur": "story",
