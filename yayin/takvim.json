@@ -462,8 +462,9 @@
   "zaman": "2026-12-28T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kum_desenleri_kanca.mp4",
   "aciklama": "Titreşen levhada kum neden çizgiler çiziyor? Kum, levhanın kımıldamadığı düğüm çizgilerinde toplanır. (Video sadeleştirilmiş bir modeldir.)\n#fizik #dalga #ses #chladni #physicsstudio",
-  "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kum_desenleri.jpg"
+  "durum": "yayinlandi",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/kum_desenleri.jpg",
+  "medya_id": "18001259574059130"
  },
  {
   "tur": "story",
