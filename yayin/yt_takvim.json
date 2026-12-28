@@ -208,19 +208,6 @@
   "video_id": "PL8uZIomv5c"
  },
  {
-  "zaman": "2026-12-28T13:00:00",
-  "video": "youtube/24_fil.mp4",
-  "baslik": "Bir fili tek başına kaldırabilir misin? #fizik #shorts",
-  "aciklama": "Tahtaya ne kadar uzaktan basmak gerekir?\n\nKonu - Tork ve Denge\n#fizik #shorts #physicsstudio",
-  "etiketler": [
-   "fizik",
-   "shorts",
-   "physicsstudio"
-  ],
-  "durum": "yayinlandi",
-  "video_id": "Z275enCy1G8"
- },
- {
   "zaman": "2026-12-28T16:00:00",
   "video": "youtube/30_makara.mp4",
   "baslik": "Arabayı tek başına kaldırabilir misin? #fizik #shorts",
@@ -369,6 +356,18 @@
   "video": "youtube/38_derin_balon.mp4",
   "baslik": "Balonu derine indirirsen ne olur? #fizik #shorts",
   "aciklama": "Her 10 metrede basınç artıyor.\n\nKonu - Gaz Basıncı\n#fizik #shorts #physicsstudio",
+  "etiketler": [
+   "fizik",
+   "shorts",
+   "physicsstudio"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "zaman": "2027-01-02T10:00:00",
+  "video": "youtube/24_fil.mp4",
+  "baslik": "Bir fili tek başına kaldırabilir misin? #fizik #shorts",
+  "aciklama": "Tahtaya ne kadar uzaktan basmak gerekir?\n\nKonu - Tork ve Denge\n#fizik #shorts #physicsstudio",
   "etiketler": [
    "fizik",
    "shorts",
