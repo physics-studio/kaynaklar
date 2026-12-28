@@ -268,8 +268,7 @@
    "shorts",
    "physicsstudio"
   ],
-  "durum": "hata",
-  "hata": "token HTTP 401: {\n  \"error\": \"invalid_client\",\n  \"error_description\": \"The OAuth client was not found.\"\n}"
+  "durum": "bekliyor"
  },
  {
   "zaman": "2026-12-28T16:00:00",
