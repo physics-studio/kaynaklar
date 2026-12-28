@@ -195,70 +195,6 @@
   "video_id": "hxQGjYYb26M"
  },
  {
-  "zaman": "2026-12-25T16:00:00",
-  "video": "youtube/24_fil.mp4",
-  "baslik": "Bir fili tek başına kaldırabilir misin? #fizik #shorts",
-  "aciklama": "Tahtaya ne kadar uzaktan basmak gerekir?\n\nKonu - Tork ve Denge\n#fizik #shorts #physicsstudio",
-  "etiketler": [
-   "fizik",
-   "shorts",
-   "physicsstudio"
-  ],
-  "durum": "hata",
-  "hata": "token HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
- },
- {
-  "zaman": "2026-12-26T10:00:00",
-  "video": "youtube/25_aci.mp4",
-  "baslik": "Hangi açı en uzağa atar? #fizik #shorts",
-  "aciklama": "Aynı hızla beş farklı açı.\n\nKonu - Atışlar\n#fizik #shorts #physicsstudio",
-  "etiketler": [
-   "fizik",
-   "shorts",
-   "physicsstudio"
-  ],
-  "durum": "atlandi"
- },
- {
-  "zaman": "2026-12-26T16:00:00",
-  "video": "youtube/26_balon.mp4",
-  "baslik": "Kaç balon bu koliyi uçurur? #fizik #shorts",
-  "aciklama": "10 balondan 450 balona.\n\nKonu - Kaldırma Kuvveti\n#fizik #shorts #physicsstudio",
-  "etiketler": [
-   "fizik",
-   "shorts",
-   "physicsstudio"
-  ],
-  "durum": "hata",
-  "hata": "token HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
- },
- {
-  "zaman": "2026-12-27T10:00:00",
-  "video": "youtube/27_halka.mp4",
-  "baslik": "Kaç metreden bırakırsan halkayı döner? #fizik #shorts",
-  "aciklama": "Halka 20 m. Yetecek yükseklik kaç?\n\nKonu - Çembersel Hareket ve Enerji\n#fizik #shorts #physicsstudio",
-  "etiketler": [
-   "fizik",
-   "shorts",
-   "physicsstudio"
-  ],
-  "durum": "hata",
-  "hata": "token HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
- },
- {
-  "zaman": "2026-12-27T16:00:00",
-  "video": "youtube/28_fren.mp4",
-  "baslik": "Duvara çarpmadan durabilir misin? #fizik #shorts",
-  "aciklama": "Hız arttıkça durma mesafesi nasıl büyür?\n\nKonu - Newton Yasaları\n#fizik #shorts #physicsstudio",
-  "etiketler": [
-   "fizik",
-   "shorts",
-   "physicsstudio"
-  ],
-  "durum": "hata",
-  "hata": "token HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
- },
- {
   "zaman": "2026-12-28T10:00:00",
   "video": "youtube/29_tam_yansima.mp4",
   "baslik": "Işığı suyun içine hapsedebilir misin? #fizik #shorts",
@@ -296,6 +232,18 @@
   "durum": "bekliyor"
  },
  {
+  "zaman": "2026-12-29T13:00:00",
+  "video": "youtube/24_fil.mp4",
+  "baslik": "Bir fili tek başına kaldırabilir misin? #fizik #shorts",
+  "aciklama": "Tahtaya ne kadar uzaktan basmak gerekir?\n\nKonu - Tork ve Denge\n#fizik #shorts #physicsstudio",
+  "etiketler": [
+   "fizik",
+   "shorts",
+   "physicsstudio"
+  ],
+  "durum": "bekliyor"
+ },
+ {
   "zaman": "2026-12-29T16:00:00",
   "video": "youtube/32_salincak.mp4",
   "baslik": "Salıncağı ne zaman itmelisin? #fizik #shorts",
@@ -312,6 +260,18 @@
   "video": "youtube/33_ses_duvari.mp4",
   "baslik": "Sesten hızlı gidersen ne olur? #fizik #shorts",
   "aciklama": "Ses dalgaları uçağın önünde birikiyor.\n\nKonu - Ses Dalgaları\n#fizik #shorts #physicsstudio",
+  "etiketler": [
+   "fizik",
+   "shorts",
+   "physicsstudio"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "zaman": "2026-12-30T13:00:00",
+  "video": "youtube/26_balon.mp4",
+  "baslik": "Kaç balon bu koliyi uçurur? #fizik #shorts",
+  "aciklama": "10 balondan 450 balona.\n\nKonu - Kaldırma Kuvveti\n#fizik #shorts #physicsstudio",
   "etiketler": [
    "fizik",
    "shorts",
@@ -344,6 +304,18 @@
   "durum": "bekliyor"
  },
  {
+  "zaman": "2026-12-31T13:00:00",
+  "video": "youtube/27_halka.mp4",
+  "baslik": "Kaç metreden bırakırsan halkayı döner? #fizik #shorts",
+  "aciklama": "Halka 20 m. Yetecek yükseklik kaç?\n\nKonu - Çembersel Hareket ve Enerji\n#fizik #shorts #physicsstudio",
+  "etiketler": [
+   "fizik",
+   "shorts",
+   "physicsstudio"
+  ],
+  "durum": "bekliyor"
+ },
+ {
   "zaman": "2026-12-31T16:00:00",
   "video": "youtube/36_parasut.mp4",
   "baslik": "Paraşüt ne kadar büyük olmalı? #fizik #shorts",
@@ -368,10 +340,34 @@
   "durum": "bekliyor"
  },
  {
+  "zaman": "2027-01-01T13:00:00",
+  "video": "youtube/28_fren.mp4",
+  "baslik": "Duvara çarpmadan durabilir misin? #fizik #shorts",
+  "aciklama": "Hız arttıkça durma mesafesi nasıl büyür?\n\nKonu - Newton Yasaları\n#fizik #shorts #physicsstudio",
+  "etiketler": [
+   "fizik",
+   "shorts",
+   "physicsstudio"
+  ],
+  "durum": "bekliyor"
+ },
+ {
   "zaman": "2027-01-01T16:00:00",
   "video": "youtube/38_derin_balon.mp4",
   "baslik": "Balonu derine indirirsen ne olur? #fizik #shorts",
   "aciklama": "Her 10 metrede basınç artıyor.\n\nKonu - Gaz Basıncı\n#fizik #shorts #physicsstudio",
+  "etiketler": [
+   "fizik",
+   "shorts",
+   "physicsstudio"
+  ],
+  "durum": "bekliyor"
+ },
+ {
+  "zaman": "2027-01-02T13:00:00",
+  "video": "youtube/25_aci.mp4",
+  "baslik": "Hangi açı en uzağa atar? #fizik #shorts",
+  "aciklama": "Aynı hızla beş farklı açı.\n\nKonu - Atışlar\n#fizik #shorts #physicsstudio",
   "etiketler": [
    "fizik",
    "shorts",
