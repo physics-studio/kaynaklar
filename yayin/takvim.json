@@ -510,8 +510,9 @@
   "zaman": "2026-12-29T17:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/sapan_kanca.mp4",
   "aciklama": "Uzay araçları yakıt harcamadan nasıl hızlanır? Enerjiyi gezegenden ödünç alarak.\n#fizik #uzay #kütleçekim #physicsstudio",
-  "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sapan.jpg"
+  "durum": "yayinlandi",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/sapan.jpg",
+  "medya_id": "18237957325322314"
  },
  {
   "tur": "story",
