@@ -494,8 +494,9 @@
   "zaman": "2026-12-29T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/aycicegi_kanca.mp4",
   "aciklama": "90°, 137°, 137,5°... Yarım derecelik fark her şeyi değiştiriyor. Altın açı ve Fibonacci sayıları aynı çiçekte.\n#fizik #matematik #altınaçı #fibonacci #physicsstudio",
-  "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/aycicegi.jpg"
+  "durum": "yayinlandi",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/aycicegi.jpg",
+  "medya_id": "17870352642692565"
  },
  {
   "tur": "story",
