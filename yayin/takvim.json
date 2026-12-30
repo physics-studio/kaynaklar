@@ -549,8 +549,9 @@
  {
   "tur": "story",
   "zaman": "2026-12-30T17:05",
-  "durum": "bekliyor",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gokkusagi_kanca.mp4"
+  "durum": "yayinlandi",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gokkusagi_kanca.mp4",
+  "medya_id": "18659848048045880"
  },
  {
   "tur": "reel",
