@@ -526,8 +526,9 @@
   "zaman": "2026-12-30T12:00",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/lorenz_kanca.mp4",
   "aciklama": "İki başlangıç arasında yalnız 0,001 fark var. Bir süre sonra bambaşka yerdeler. Lorenz çekicisi ve kaos.\n#fizik #kaos #kelebeketkisi #lorenz #physicsstudio",
-  "durum": "bekliyor",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/lorenz.jpg"
+  "durum": "yayinlandi",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/lorenz.jpg",
+  "medya_id": "18383476267210152"
  },
  {
   "tur": "story",
