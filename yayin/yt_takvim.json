@@ -268,7 +268,7 @@
    "shorts",
    "physicsstudio"
   ],
-  "durum": "bekliyor"
+  "durum": "atlandi"
  },
  {
   "zaman": "2026-12-30T13:00:00",
@@ -280,7 +280,8 @@
    "shorts",
    "physicsstudio"
   ],
-  "durum": "bekliyor"
+  "durum": "yayinlandi",
+  "video_id": "3fcgFN_r2e4"
  },
  {
   "zaman": "2026-12-30T16:00:00",
@@ -292,7 +293,8 @@
    "shorts",
    "physicsstudio"
   ],
-  "durum": "bekliyor"
+  "durum": "yayinlandi",
+  "video_id": "7yObRBQx9lw"
  },
  {
   "zaman": "2026-12-31T10:00:00",
