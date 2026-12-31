@@ -619,8 +619,9 @@
  {
   "tur": "story",
   "zaman": "2026-12-31T20:05",
-  "durum": "bekliyor",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/vuru_kanca.mp4"
+  "durum": "yayinlandi",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/vuru_kanca.mp4",
+  "medya_id": "18117141278090180"
  },
  {
   "tur": "reel",
