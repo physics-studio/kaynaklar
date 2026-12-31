@@ -603,8 +603,9 @@
  {
   "tur": "story",
   "zaman": "2026-12-31T17:16",
-  "durum": "bekliyor",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/camasir_ipi_v2_kanca.mp4"
+  "durum": "yayinlandi",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/camasir_ipi_v2_kanca.mp4",
+  "medya_id": "18104202158442316"
  },
  {
   "tur": "reel",
