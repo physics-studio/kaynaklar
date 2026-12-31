@@ -571,8 +571,9 @@
  {
   "tur": "story",
   "zaman": "2026-12-31T12:05",
-  "durum": "bekliyor",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_yarik_iki_yarik.mp4"
+  "durum": "yayinlandi",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/cift_yarik_iki_yarik.mp4",
+  "medya_id": "18134628562843732"
  },
  {
   "tur": "reel",
