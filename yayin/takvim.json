@@ -587,8 +587,9 @@
  {
   "tur": "story",
   "zaman": "2026-12-31T17:05",
-  "durum": "bekliyor",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gelgit_kanca.mp4"
+  "durum": "yayinlandi",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/gelgit_kanca.mp4",
+  "medya_id": "18141331481506271"
  },
  {
   "tur": "reel",
