@@ -594,10 +594,11 @@
  {
   "tur": "reel",
   "zaman": "2026-12-31T17:11",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/camasir_ipi_v2_kanca.mp4",
   "aciklama": "Çamaşır ipi neden tam gerilemiyor?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #kuvvet #vektör #denge",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/camasir_ipi.jpg"
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/camasir_ipi.jpg",
+  "medya_id": "18393778390300718"
  },
  {
   "tur": "story",
