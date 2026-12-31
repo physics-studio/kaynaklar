@@ -610,10 +610,11 @@
  {
   "tur": "reel",
   "zaman": "2026-12-31T20:00",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/vuru_kanca.mp4",
   "aciklama": "İki ses neden dalgalı duyulur? Sesi aç.\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #vuru #ses #frekans",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/vuru.jpg"
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/vuru.jpg",
+  "medya_id": "17955401829368458"
  },
  {
   "tur": "story",
