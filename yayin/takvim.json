@@ -641,9 +641,10 @@
  {
   "tur": "reel",
   "zaman": "2027-01-01T17:00",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ayni_anda_duser_kanca.mp4",
-  "aciklama": "Biri bırakıldı, biri yatay fırlatıldı. Hangisi önce düşer?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #yks #hareket"
+  "aciklama": "Biri bırakıldı, biri yatay fırlatıldı. Hangisi önce düşer?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #yks #hareket",
+  "medya_id": "18124538456011083"
  },
  {
   "tur": "story",
