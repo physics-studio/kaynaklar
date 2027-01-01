@@ -649,8 +649,9 @@
  {
   "tur": "story",
   "zaman": "2027-01-01T17:05",
-  "durum": "bekliyor",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ayni_anda_duser_kanca.mp4"
+  "durum": "yayinlandi",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ayni_anda_duser_kanca.mp4",
+  "medya_id": "18112616006370652"
  },
  {
   "tur": "reel",
