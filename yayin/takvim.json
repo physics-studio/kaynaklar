@@ -626,9 +626,10 @@
  {
   "tur": "reel",
   "zaman": "2027-01-01T12:00",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ay_dusmez_kanca.mp4",
-  "aciklama": "Ay neden Dünya’ya düşmüyor?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #ay #yerçekimi"
+  "aciklama": "Ay neden Dünya’ya düşmüyor?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #ay #yerçekimi",
+  "medya_id": "18141894619834835"
  },
  {
   "tur": "story",
