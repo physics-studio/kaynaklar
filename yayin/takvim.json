@@ -634,8 +634,9 @@
  {
   "tur": "story",
   "zaman": "2027-01-01T12:05",
-  "durum": "bekliyor",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ay_dusmez_kanca.mp4"
+  "durum": "yayinlandi",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/ay_dusmez_kanca.mp4",
+  "medya_id": "18486044113136166"
  },
  {
   "tur": "reel",
