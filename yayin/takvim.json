@@ -665,8 +665,9 @@
  {
   "tur": "story",
   "zaman": "2027-01-01T20:05",
-  "durum": "bekliyor",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/metronom_kanca.mp4"
+  "durum": "yayinlandi",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/metronom_kanca.mp4",
+  "medya_id": "18042810713893151"
  },
  {
   "tur": "reel",
