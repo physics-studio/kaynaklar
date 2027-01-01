@@ -656,10 +656,11 @@
  {
   "tur": "reel",
   "zaman": "2027-01-01T20:00",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/metronom_kanca.mp4",
   "aciklama": "Metronomun ağırlığını yukarı kaydırırsan hızlanır mı, yavaşlar mı?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #sarkaç #periyot #müzik",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/metronom.jpg"
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/metronom.jpg",
+  "medya_id": "18110954069376423"
  },
  {
   "tur": "story",
