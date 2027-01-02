@@ -681,8 +681,9 @@
  {
   "tur": "story",
   "zaman": "2027-01-02T12:05",
-  "durum": "bekliyor",
-  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kamyon_kanca.mp4"
+  "durum": "yayinlandi",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kamyon_kanca.mp4",
+  "medya_id": "17933251662444703"
  },
  {
   "tur": "reel",
