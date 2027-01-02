@@ -710,5 +710,13 @@
   "zaman": "2027-01-03T12:05",
   "durum": "bekliyor",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/yuvarlanma_kanca.mp4"
+ },
+ {
+  "tur": "reel",
+  "zaman": "2027-01-03T17:00",
+  "durum": "bekliyor",
+  "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/halka_3d_v2.mp4",
+  "aciklama": "Bu halkayı dönmek için araç en az kaç metreden bırakılmalı?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #çembersel #enerji #mekanik",
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/halka_3d.jpg"
  }
 ]
