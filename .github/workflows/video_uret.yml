@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       video: {description: "uretim/ altindaki klasor", default: "halka"}
-permissions: {contents: read}
+permissions: {contents: write}
 env:
   DIZIN: uretim/${{ inputs.video }}
 jobs:
@@ -65,3 +65,10 @@ jobs:
           ffmpeg -v error -y -framerate 30 -i frames/%05d.jpg -i ses.wav -c:v libx264 -crf 20 -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart video.mp4
       - uses: actions/upload-artifact@v4
         with: {name: video, path: "${{ env.DIZIN }}/video.mp4"}
+      - name: Videoyu cikti dalina koy
+        run: |
+          cp "$DIZIN/video.mp4" /tmp/v.mp4
+          git checkout -q --orphan cikti-yeni && git rm -rqf . && cp /tmp/v.mp4 ${{ inputs.video }}.mp4
+          git add ${{ inputs.video }}.mp4
+          git -c user.name=uretim -c user.email=uretim@users.noreply.github.com commit -qm "Uretilen video: ${{ inputs.video }}"
+          git push -qf origin HEAD:cikti
