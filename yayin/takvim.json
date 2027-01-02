@@ -672,10 +672,11 @@
  {
   "tur": "reel",
   "zaman": "2027-01-02T12:00",
-  "durum": "bekliyor",
+  "durum": "yayinlandi",
   "video": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/videolar/kamyon_kanca.mp4",
   "aciklama": "Biri köprüden, biri vadiden: hangi kamyon önce varır?\n\nTakip edip beğenirsen sevinirim 🙏\n\n#physicsstudio #fizik #enerji #hız #mekanik",
-  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/iki_kamyon.jpg"
+  "kapak": "https://raw.githubusercontent.com/physics-studio/kaynaklar/main/kapaklar/iki_kamyon.jpg",
+  "medya_id": "18142139383825342"
  },
  {
   "tur": "story",
